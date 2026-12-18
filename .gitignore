@@ -1,0 +1,11 @@
+# raw, unflattened originals and video stay out of the repo
+*.HEIC
+*.heic
+*.MOV
+*.mov
+originals/
+# reduced copies used only for the Claude-hosted preview
+web/
+.claude/
+.DS_Store
+__pycache__/

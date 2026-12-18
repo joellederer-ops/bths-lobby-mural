@@ -1,0 +1,1461 @@
+{
+ "meta": {
+  "title": "The History of Mankind in Terms of Mental and Physical Labor",
+  "artist": "Maxwell W. Starr",
+  "source": "Brooklyn Tech Lobby Mural: Exhaustive Master Reference & Archive (Tier 3)",
+  "image_count": 130,
+  "gallery": [
+   "IMG_9269.jpg",
+   "IMG_9270.jpg",
+   "IMG_9271.jpg",
+   "IMG_9273.jpg",
+   "IMG_9274.jpg",
+   "IMG_9276.jpg",
+   "IMG_9278.jpg",
+   "IMG_9279.jpg",
+   "IMG_9280.jpg",
+   "IMG_9281.jpg",
+   "IMG_9283.jpg",
+   "IMG_9285.jpg",
+   "IMG_9286.jpg",
+   "IMG_9287.jpg",
+   "IMG_9289.jpg",
+   "IMG_9290.jpg",
+   "IMG_9291.jpg",
+   "IMG_9293.jpg",
+   "IMG_9294.jpg",
+   "IMG_9295.jpg",
+   "IMG_9296.jpg",
+   "IMG_9298.jpg",
+   "IMG_9299.jpg",
+   "IMG_9300.jpg",
+   "IMG_9302.jpg",
+   "IMG_9303.jpg",
+   "IMG_9305.jpg",
+   "IMG_9307.jpg",
+   "IMG_9308.jpg",
+   "IMG_9309.jpg",
+   "IMG_9310.jpg",
+   "IMG_9313.jpg",
+   "IMG_9314.jpg",
+   "IMG_9315.jpg",
+   "IMG_9317.jpg",
+   "IMG_9318.jpg",
+   "IMG_9320.jpg",
+   "IMG_9321.jpg",
+   "IMG_9322.jpg",
+   "IMG_9323.jpg",
+   "IMG_9325.jpg",
+   "IMG_9326.jpg",
+   "IMG_9327.jpg",
+   "IMG_9328.jpg",
+   "IMG_9329.jpg",
+   "IMG_9331.jpg",
+   "IMG_9336.jpg",
+   "IMG_9337.jpg",
+   "IMG_9338.jpg",
+   "IMG_9340.jpg",
+   "IMG_9341.jpg",
+   "IMG_9342.jpg",
+   "IMG_9343.jpg",
+   "IMG_9345.jpg",
+   "IMG_9346.jpg",
+   "IMG_9348.jpg",
+   "IMG_9349.jpg",
+   "IMG_9351.jpg",
+   "IMG_9352.jpg",
+   "IMG_9353.jpg",
+   "IMG_9354.jpg",
+   "IMG_9355.jpg",
+   "IMG_9357.jpg",
+   "IMG_9358.jpg",
+   "IMG_9359.jpg",
+   "IMG_9361.jpg",
+   "IMG_9363.jpg",
+   "IMG_9364.jpg",
+   "IMG_9366.jpg",
+   "IMG_9369.jpg",
+   "IMG_9371.jpg",
+   "IMG_9372.jpg",
+   "IMG_9373.jpg",
+   "IMG_9374.jpg",
+   "IMG_9375.jpg",
+   "IMG_9376.jpg",
+   "IMG_9378.jpg",
+   "IMG_9380.jpg",
+   "IMG_9381.jpg",
+   "IMG_9382.jpg",
+   "IMG_9383.jpg",
+   "IMG_9385.jpg",
+   "IMG_9386.jpg",
+   "IMG_9387.jpg",
+   "IMG_9389.jpg",
+   "IMG_9390.jpg",
+   "IMG_9391.jpg",
+   "IMG_9392.jpg",
+   "IMG_9394.jpg",
+   "IMG_9395.jpg",
+   "IMG_9396.jpg",
+   "IMG_9397.jpg",
+   "IMG_9398.jpg"
+  ],
+  "image_note": "Photos for the swastika (IMG_9391-9392), open books (IMG_9318-9321) and curved spandrel (IMG_9342-9347) are as named in the reference; other photo matches were made by eye."
+ },
+ "entries": [
+  {
+   "id": "the-thinker",
+   "wall": "North",
+   "section": "Center (Above Fireplace)",
+   "category": "Figure",
+   "title": "“The Thinker” (Archetypal Engineer-Creator)",
+   "formula_or_text": "",
+   "description": "Furrowed-brow figure holding an oversized drafting triangle and compass over an open book and inkwell, framed by scrolls of blueprints.",
+   "significance": "The mural’s point of origin, from which the story splits into physical labor (east) and mental labor (west). 1930s newspapers frequently compared the face to Franklin D. Roosevelt.",
+   "images": [
+    "IMG_9294.jpg",
+    "IMG_9386.jpg",
+    "IMG_9293.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "mantel-inscription",
+   "wall": "North",
+   "section": "Fireplace Mantel",
+   "category": "Inscription",
+   "title": "Carved Stone Mantel Text",
+   "formula_or_text": "MATHEMATICS • SCIENCE • TECHNOLOGY",
+   "description": "Carved into the stone fireplace mantel directly beneath The Thinker, visible behind the black safety railing.",
+   "significance": "Names the three disciplines the school was built to teach, set in stone below the painted origin figure.",
+   "images": [
+    "IMG_9383.jpg",
+    "IMG_9385.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "greek-thinkers",
+   "wall": "North",
+   "section": "Left Flank (to West)",
+   "category": "Figure",
+   "title": "Classical Greek Thinkers & the Parthenon",
+   "formula_or_text": "",
+   "description": "Classical Greek thinkers gathered with geometric diagrams and an unrolled scroll, with the Parthenon on the horizon.",
+   "significance": "Opens the transition to Mental Labor: the west wall’s history of ideas begins in ancient Greece.",
+   "images": [
+    "IMG_9376.jpg",
+    "IMG_9291.jpg",
+    "IMG_9290.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "heron-aeolipile",
+   "wall": "North",
+   "section": "Left Flank (to West)",
+   "category": "Apparatus",
+   "title": "Heron’s Aeolipile",
+   "formula_or_text": "",
+   "description": "An early steam sphere attributed to Heron of Alexandria, shown among the Greek thinkers.",
+   "significance": "The first recorded device to turn steam into rotary motion, a distant ancestor of the steam engines on the east and west walls.",
+   "images": [
+    "IMG_9376.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "border-superstition",
+   "wall": "North",
+   "section": "Left Flank (to West)",
+   "category": "Inscription",
+   "title": "Uncial Border Fragment: “…SUPERSTITION”",
+   "formula_or_text": "…SUPERSTITION",
+   "description": "The closing word of the lower-border inscription, reached where the ribbon meets the north wall on its western side.",
+   "significance": "The inscription ends on the word the whole mural argues against: progress triumphant over ignorance and superstition.",
+   "images": [
+    "IMG_9290.jpg",
+    "IMG_9289.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "prehistoric-hunting",
+   "wall": "North",
+   "section": "Right Flank (to East)",
+   "category": "Figure",
+   "title": "Prehistoric Hunting & the Discovery of Fire",
+   "formula_or_text": "",
+   "description": "Prehistoric hunters with club and bow, and the discovery of fire.",
+   "significance": "Opens the transition to Physical Labor: human power begins with muscle, simple tools and fire.",
+   "images": [
+    "IMG_9295.jpg",
+    "IMG_9296.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "egyptian-labor",
+   "wall": "North",
+   "section": "Right Flank (to East)",
+   "category": "Figure",
+   "title": "Egyptian Slave Labor Vignette",
+   "formula_or_text": "",
+   "description": "A vignette of forced labor in ancient Egypt.",
+   "significance": "Shows physical labor before machines, done by human force under compulsion.",
+   "images": [
+    "IMG_9298.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "draft-animals",
+   "wall": "North",
+   "section": "Right Flank (to East)",
+   "category": "Figure",
+   "title": "Domestication of Draft Animals",
+   "formula_or_text": "",
+   "description": "Camels, oxen and horses harnessed for work.",
+   "significance": "The first step in multiplying human muscle: borrowing the strength of animals.",
+   "images": [
+    "IMG_9298.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "border-union",
+   "wall": "North",
+   "section": "Right Flank (to East)",
+   "category": "Inscription",
+   "title": "Uncial Border Fragment: “…BY THE UNION OF…”",
+   "formula_or_text": "…BY THE UNION OF…",
+   "description": "The opening words of the lower-border inscription, where the ribbon begins on the east side of the north wall.",
+   "significance": "“Thus by the union of mind & matter” states the mural’s thesis at the start of the ribbon.",
+   "images": [
+    "IMG_9298.jpg",
+    "IMG_9299.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "simple-machines",
+   "wall": "East",
+   "section": "Early Mechanical Age",
+   "category": "Apparatus",
+   "title": "Pulley, Rollers & Wheel",
+   "formula_or_text": "",
+   "description": "Fundamental simple machines multiplying human muscle force.",
+   "significance": "The mechanical basis of everything that follows on the east wall: force multiplied by leverage, rolling and rotation.",
+   "images": [
+    "IMG_9299.jpg",
+    "IMG_9300.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "windmill-sailboat",
+   "wall": "East",
+   "section": "Early Mechanical Age",
+   "category": "Apparatus",
+   "title": "Windmill & Sailboat",
+   "formula_or_text": "",
+   "description": "The transition from muscle to wind power via the windmill and the sailboat.",
+   "significance": "The first harnessing of a natural force, in the words of the inscription, beyond human and animal strength.",
+   "images": [
+    "IMG_9299.jpg",
+    "IMG_9300.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "heroic-worker",
+   "wall": "East",
+   "section": "Left of Archway",
+   "category": "Figure",
+   "title": "Heroic Industrial Worker",
+   "formula_or_text": "",
+   "description": "Muscular laborer in overalls amid heavy chains, hooks and steam piping, gripping a pulley rope with one hand and pointing toward an electrical generator/turbine housing with the other.",
+   "significance": "The east wall’s counterpart to the scientists of the west wall: physical labor shown as heroic, pointing toward electrical power.",
+   "images": [
+    "IMG_9302.jpg",
+    "IMG_9300.jpg",
+    "IMG_9303.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "industrial-infrastructure",
+   "wall": "East",
+   "section": "Power & Industry Spandrel",
+   "category": "Apparatus",
+   "title": "Industrial Infrastructure",
+   "formula_or_text": "",
+   "description": "Steam power, hydroelectric dams, oil industry symbols and electrical power plants, bridging across the archway.",
+   "significance": "Carries the story of power over the archway toward the 20th-century engineering of the south wall.",
+   "images": [
+    "IMG_9305.jpg",
+    "IMG_9307.jpg",
+    "IMG_9308.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "clenched-fist",
+   "wall": "South",
+   "section": "Far Left",
+   "category": "Figure",
+   "title": "Clenched Fist",
+   "formula_or_text": "",
+   "description": "An oversized fist above the doorway at the far left of the south wall.",
+   "significance": "Symbolizes collective human force, echoing Diego Rivera’s murals.",
+   "images": [
+    "IMG_9309.jpg",
+    "IMG_9310.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "bridge-surveyor",
+   "wall": "South",
+   "section": "Far Left",
+   "category": "Apparatus",
+   "title": "Suspension Bridge, Surveyor, Turbines & Locomotive",
+   "formula_or_text": "",
+   "description": "A modern suspension bridge, a surveyor, hydroelectric turbines and a speeding locomotive.",
+   "significance": "Modern engineering at full scale: the infrastructure that 1930s engineers and Brooklyn Tech graduates were building.",
+   "images": [
+    "IMG_9313.jpg",
+    "IMG_9314.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "starr-self-portrait",
+   "wall": "South",
+   "section": "Left of Center (Drafting Table)",
+   "category": "Hidden Detail",
+   "title": "Maxwell W. Starr Self-Portrait",
+   "formula_or_text": "",
+   "description": "Three contemporary engineers/students work over open books. The mustachioed man in the white shirt pointing at the drafting board is Maxwell W. Starr, flanked by a female drafter (left) and a Black colleague (right).",
+   "significance": "The artist placed himself among modern engineers. The group includes a woman and a Black colleague, progressive for a 1934 public commission.",
+   "images": [
+    "IMG_9389.jpg",
+    "IMG_9390.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "discarded-swastika",
+   "wall": "South",
+   "section": "Lower Scrap Pile",
+   "category": "Hidden Detail",
+   "title": "Discarded Swastika",
+   "formula_or_text": "",
+   "description": "Directly beneath the muscular worker’s arm and above the uncial text “…WITHIN HIS…”, a broken swastika lies tangled in scrap metal and chains.",
+   "significance": "Symbolizes the defeat of fascism and tyranny by reason, labor and modern industry.",
+   "images": [
+    "IMG_9391.jpg",
+    "IMG_9392.jpg"
+   ],
+   "image_match": "reference"
+  },
+  {
+   "id": "clasped-hands",
+   "wall": "South",
+   "section": "Central Apex (Above Doorway)",
+   "category": "Figure",
+   "title": "Clasped Hands",
+   "formula_or_text": "",
+   "description": "Recessed clasped hands above the central doorway of the south wall.",
+   "significance": "Symbolize the unity of mental and physical power: the meeting point of the east and west walls.",
+   "images": [
+    "IMG_9317.jpg",
+    "IMG_9396.jpg",
+    "IMG_9398.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "five-senses",
+   "wall": "South",
+   "section": "Central Apex (Above Doorway)",
+   "category": "Inscription",
+   "title": "Brain / Five Senses Icon",
+   "formula_or_text": "SIGHT • TOUCH • HEARING • TASTE • SMELL",
+   "description": "Directly above the clasped hands sits a starburst brain ringed by the labels of the five senses.",
+   "significance": "Presents the senses as the origin of scientific knowledge: observation comes first.",
+   "images": [
+    "IMG_9320.jpg",
+    "IMG_9397.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "schrodinger",
+   "wall": "South",
+   "section": "Central Apex (Equations)",
+   "category": "Equation & Law",
+   "title": "Schrödinger’s Wave Equation",
+   "formula_or_text": "∇²χ + (8π²m / h²)(W − V)χ = 0",
+   "description": "Written across the apex beside the five-senses starburst.",
+   "significance": "Mathematically resolves wave–particle duality; the most recent physics in the mural when it was painted.",
+   "images": [
+    "IMG_9320.jpg",
+    "IMG_9396.jpg",
+    "IMG_9397.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "wien-displacement",
+   "wall": "South",
+   "section": "Central Apex (Equations)",
+   "category": "Equation & Law",
+   "title": "Wien’s Displacement Law",
+   "formula_or_text": "",
+   "description": "Paired with Schrödinger’s equation at the apex.",
+   "significance": "Relates the temperature of a glowing body to the wavelength at which it shines most brightly.",
+   "images": [
+    "IMG_9396.jpg",
+    "IMG_9397.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "snell-law",
+   "wall": "South",
+   "section": "Central Apex (Equations)",
+   "category": "Equation & Law",
+   "title": "Snell’s Law of Refraction",
+   "formula_or_text": "",
+   "description": "Paired with Schrödinger’s equation at the apex.",
+   "significance": "Describes how light bends as it passes from one medium into another.",
+   "images": [
+    "IMG_9396.jpg",
+    "IMG_9397.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "einstein",
+   "wall": "South",
+   "section": "Central Apex (Equations)",
+   "category": "Equation & Law",
+   "title": "Einstein’s Theory",
+   "formula_or_text": "E = mc²",
+   "description": "Shown on the open books at the apex.",
+   "significance": "The equivalence of mass and energy.",
+   "images": [
+    "IMG_9318.jpg",
+    "IMG_9321.jpg"
+   ],
+   "image_match": "reference"
+  },
+  {
+   "id": "laws-of-motion-south",
+   "wall": "South",
+   "section": "Central Apex (Equations)",
+   "category": "Equation & Law",
+   "title": "Laws of Motion (1, 2, 3)",
+   "formula_or_text": "",
+   "description": "Shown on the open books at the apex.",
+   "significance": "Newton’s three laws, repeated here among modern physics; they also appear with Newton on the west wall.",
+   "images": [
+    "IMG_9318.jpg",
+    "IMG_9321.jpg"
+   ],
+   "image_match": "reference"
+  },
+  {
+   "id": "organic-growth",
+   "wall": "South",
+   "section": "Central Apex (Equations)",
+   "category": "Equation & Law",
+   "title": "Law of Organic Growth & Decadence",
+   "formula_or_text": "A = Pe^(rt)",
+   "description": "Shown on the open books at the apex.",
+   "significance": "Exponential growth and decay, the law behind compound interest, population growth and radioactive decay.",
+   "images": [
+    "IMG_9320.jpg"
+   ],
+   "image_match": "reference"
+  },
+  {
+   "id": "law-of-probability",
+   "wall": "South",
+   "section": "Central Apex (Equations)",
+   "category": "Equation & Law",
+   "title": "Law of Probability",
+   "formula_or_text": "",
+   "description": "Shown on the open books at the apex.",
+   "significance": "The mathematics of chance, which underlies quantum theory and statistics.",
+   "images": [
+    "IMG_9320.jpg"
+   ],
+   "image_match": "reference"
+  },
+  {
+   "id": "negation-of-negation",
+   "wall": "South",
+   "section": "Open Books",
+   "category": "Philosophy & Text",
+   "title": "Negation of Negation",
+   "formula_or_text": "(−a)(−a) = a²",
+   "description": "A philosophical maxim illustrated by algebra on the open reference pages.",
+   "significance": "A principle of dialectical philosophy, shown with the rule that a negative times a negative is positive.",
+   "images": [
+    "IMG_9318.jpg",
+    "IMG_9320.jpg",
+    "IMG_9321.jpg"
+   ],
+   "image_match": "reference"
+  },
+  {
+   "id": "dialectical-materialism",
+   "wall": "South",
+   "section": "Open Books",
+   "category": "Philosophy & Text",
+   "title": "Dialectical Materialism Maxims",
+   "formula_or_text": "",
+   "description": "Maxims of dialectical materialism printed on the open reference pages.",
+   "significance": "Places 1930s philosophical and economic thought alongside physics on the same open books.",
+   "images": [
+    "IMG_9318.jpg",
+    "IMG_9321.jpg"
+   ],
+   "image_match": "reference"
+  },
+  {
+   "id": "political-economy",
+   "wall": "South",
+   "section": "Open Books",
+   "category": "Philosophy & Text",
+   "title": "Political Economy",
+   "formula_or_text": "M−C−M+m and C−M−C",
+   "description": "Formulas of exchange on the open reference pages.",
+   "significance": "Two formulas of exchange: money buying goods to be sold for more money, and goods sold for money to buy other goods.",
+   "images": [
+    "IMG_9318.jpg"
+   ],
+   "image_match": "reference"
+  },
+  {
+   "id": "unity-of-opposites",
+   "wall": "South",
+   "section": "Open Books",
+   "category": "Philosophy & Text",
+   "title": "Unity of Opposites",
+   "formula_or_text": "F = mm′/ur²",
+   "description": "An inverse-square force law labeled with a philosophical principle on the open reference pages.",
+   "significance": "Pairs a dialectical idea with the physics of attraction between opposite charges or poles.",
+   "images": [
+    "IMG_9320.jpg"
+   ],
+   "image_match": "reference"
+  },
+  {
+   "id": "physical-constants",
+   "wall": "South",
+   "section": "Open Books",
+   "category": "Philosophy & Text",
+   "title": "Physical Constants",
+   "formula_or_text": "Electron • Avogadro Constant • Boltzmann Constant • Planck’s Element • Wien Constant • Stefan’s Constant",
+   "description": "A table of physical constants on the open reference pages.",
+   "significance": "The measured numbers on which modern physics and chemistry rest.",
+   "images": [
+    "IMG_9318.jpg",
+    "IMG_9321.jpg"
+   ],
+   "image_match": "reference"
+  },
+  {
+   "id": "xray-tube",
+   "wall": "South",
+   "section": "Right of Center (Atomic & Quantum)",
+   "category": "Apparatus",
+   "title": "X-Ray / Vacuum Tube",
+   "formula_or_text": "",
+   "description": "An X-ray (vacuum) tube painted directly above the uncial fragment “…HANDS POWER O…”.",
+   "significance": "X-rays, discovered in 1895, opened the study of the atom’s interior.",
+   "images": [
+    "IMG_9387.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "jj-thomson",
+   "wall": "South",
+   "section": "Right of Center (Atomic & Quantum)",
+   "category": "Equation & Law",
+   "title": "J. J. Thomson — Cathode Ray Tube",
+   "formula_or_text": "e/m",
+   "description": "Thomson with a cathode ray tube and the charge-to-mass ratio of the electron.",
+   "significance": "Measuring e/m in 1897 identified the electron, the first subatomic particle.",
+   "images": [
+    "IMG_9394.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "planck",
+   "wall": "South",
+   "section": "Right of Center (Atomic & Quantum)",
+   "category": "Equation & Law",
+   "title": "Max Planck — “PLANCK’S QUANTUM”",
+   "formula_or_text": "ε = hν",
+   "description": "A figure holds a sheet labeled “PLANCK’S QUANTUM”.",
+   "significance": "Energy comes in discrete packets proportional to frequency: the founding idea of quantum theory.",
+   "images": [
+    "IMG_9394.jpg",
+    "IMG_9395.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "chadwick",
+   "wall": "South",
+   "section": "Right of Center (Atomic & Quantum)",
+   "category": "Apparatus",
+   "title": "James Chadwick — Production of Neutrons",
+   "formula_or_text": "",
+   "description": "Chadwick’s production of neutrons.",
+   "significance": "The neutron was discovered in 1932, two years before the mural was begun.",
+   "images": [
+    "IMG_9395.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "rutherford",
+   "wall": "South",
+   "section": "Right of Center (Atomic & Quantum)",
+   "category": "Apparatus",
+   "title": "Rutherford — Atomic Structure",
+   "formula_or_text": "",
+   "description": "A plaque labeled “RUTHERFORD EXPERIMENT”.",
+   "significance": "Rutherford’s scattering experiment revealed the dense atomic nucleus.",
+   "images": [
+    "IMG_9325.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "aston-spectrograph",
+   "wall": "South",
+   "section": "Right of Center (Atomic & Quantum)",
+   "category": "Apparatus",
+   "title": "Aston’s Mass Spectrograph",
+   "formula_or_text": "",
+   "description": "A large plaque labeled “ASTON’S MASS SPECTROGRAPH”.",
+   "significance": "Sorted atoms by mass and confirmed the existence of isotopes.",
+   "images": [
+    "IMG_9323.jpg",
+    "IMG_9325.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "bohr-sommerfeld-moseley",
+   "wall": "South",
+   "section": "Right of Center (Atomic & Quantum)",
+   "category": "Equation & Law",
+   "title": "Bohr–Sommerfeld Hydrogen Atom & Moseley’s Law",
+   "formula_or_text": "",
+   "description": "The Bohr–Sommerfeld model of the hydrogen atom, with Moseley’s Law.",
+   "significance": "Early quantum models of the atom; Moseley’s Law ordered the elements by atomic number.",
+   "images": [
+    "IMG_9323.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "compton",
+   "wall": "South",
+   "section": "Right of Center (Atomic & Quantum)",
+   "category": "Equation & Law",
+   "title": "Compton Cosmic Ray (Wavelength Shift)",
+   "formula_or_text": "",
+   "description": "Compton’s cosmic ray work and wavelength shift.",
+   "significance": "The Compton shift showed that light scatters off electrons like a particle.",
+   "images": [
+    "IMG_9328.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "laue-spots",
+   "wall": "South",
+   "section": "Right of Center (Atomic & Quantum)",
+   "category": "Equation & Law",
+   "title": "Theory of Laue Spots (X-Ray Diffraction)",
+   "formula_or_text": "",
+   "description": "A spot-pattern diagram labeled for Laue’s theory.",
+   "significance": "X-ray diffraction patterns proved X-rays are waves and revealed the structure of crystals.",
+   "images": [
+    "IMG_9323.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "millikan",
+   "wall": "South",
+   "section": "Right of Center (Atomic & Quantum)",
+   "category": "Apparatus",
+   "title": "Millikan Oil-Drop Experiment",
+   "formula_or_text": "",
+   "description": "A plaque labeled “MILLIKAN EXPERIMENT”.",
+   "significance": "Measured the charge of a single electron.",
+   "images": [
+    "IMG_9325.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "michelson-morley",
+   "wall": "South",
+   "section": "Right of Center (Optics & Space)",
+   "category": "Apparatus",
+   "title": "Michelson–Morley Interferometer",
+   "formula_or_text": "",
+   "description": "A scientist sights through an instrument beside plaques labeled “MICHELSON–MORLEY” and “INTERFEROMETER”.",
+   "significance": "Measured the velocity of light; the experiment’s result paved the way for relativity.",
+   "images": [
+    "IMG_9322.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "telescope-100in",
+   "wall": "South",
+   "section": "Right of Center (Optics & Space)",
+   "category": "Apparatus",
+   "title": "100-Inch Telescope",
+   "formula_or_text": "",
+   "description": "The 100-inch telescope, shown in the optics and space group.",
+   "significance": "The 100-inch Hooker telescope at Mount Wilson was the largest in the world when the mural was painted.",
+   "images": [
+    "IMG_9322.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "arctic-exploration",
+   "wall": "South",
+   "section": "Right of Center (Optics & Space)",
+   "category": "Apparatus",
+   "title": "Arctic Exploration Motifs",
+   "formula_or_text": "",
+   "description": "Arctic exploration motifs in the optics and space group.",
+   "significance": "Exploration of the earth’s last frontiers, shown alongside the exploration of space.",
+   "images": [
+    "IMG_9322.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "edison-fleming-deforest",
+   "wall": "South",
+   "section": "Right of Center (Electronics & Chem)",
+   "category": "Apparatus",
+   "title": "Edison Effect, Fleming Valve & De Forest Grid",
+   "formula_or_text": "",
+   "description": "A large vacuum tube with plaques labeled “EDISON EFFECT” and “FLEMING VALVE”.",
+   "significance": "The three steps that produced the vacuum tube, the basis of radio and early electronics.",
+   "images": [
+    "IMG_9327.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "steinmetz",
+   "wall": "South",
+   "section": "Right of Center (Electronics & Chem)",
+   "category": "Equation & Law",
+   "title": "Steinmetz Hysteresis",
+   "formula_or_text": "W = ηB^1.6",
+   "description": "Steinmetz at work beside a plaque with his hysteresis law.",
+   "significance": "Gives the energy lost in iron as it is magnetized and demagnetized, essential to transformer and motor design.",
+   "images": [
+    "IMG_9328.jpg",
+    "IMG_9329.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "henry-electromagnet",
+   "wall": "South",
+   "section": "Right of Center (Electronics & Chem)",
+   "category": "Apparatus",
+   "title": "Henry Electromagnet",
+   "formula_or_text": "",
+   "description": "Joseph Henry’s electromagnet.",
+   "significance": "Henry’s powerful electromagnets made the telegraph and electric motor practical.",
+   "images": [
+    "IMG_9329.jpg",
+    "IMG_9276.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "pupin-coil",
+   "wall": "South",
+   "section": "Right of Center (Electronics & Chem)",
+   "category": "Apparatus",
+   "title": "Pupin Loading Coil",
+   "formula_or_text": "",
+   "description": "A plaque labeled “PUPIN”, with the loading coil.",
+   "significance": "The loading coil made long-distance telephone lines possible.",
+   "images": [
+    "IMG_9328.jpg",
+    "IMG_9329.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "morse-code",
+   "wall": "South",
+   "section": "Right of Center (Electronics & Chem)",
+   "category": "Apparatus",
+   "title": "Morse Code",
+   "formula_or_text": "",
+   "description": "Morse code and the telegraph, in the electronics group.",
+   "significance": "The first practical electrical communication over long distances.",
+   "images": [
+    "IMG_9329.jpg",
+    "IMG_9276.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "hertz",
+   "wall": "South",
+   "section": "Right of Center (Electronics & Chem)",
+   "category": "Equation & Law",
+   "title": "Hertz — Electromagnetic Wave Theory",
+   "formula_or_text": "",
+   "description": "A plaque labeled for Hertz in the electronics group.",
+   "significance": "Hertz produced and detected radio waves, confirming Maxwell’s theory.",
+   "images": [
+    "IMG_9331.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "maxwell",
+   "wall": "South",
+   "section": "Right of Center (Electronics & Chem)",
+   "category": "Equation & Law",
+   "title": "Maxwell’s Electromagnetic Theory",
+   "formula_or_text": "F = 4πQ/A",
+   "description": "James Clerk Maxwell, bearded, reads from a sheet headed “MAXWELL’S ELECTROMAGNETIC THEORY”.",
+   "significance": "Unified electricity, magnetism and light into a single theory.",
+   "images": [
+    "IMG_9338.jpg",
+    "IMG_9340.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "rayleigh-ramsay",
+   "wall": "South",
+   "section": "Right of Center (Electronics & Chem)",
+   "category": "Equation & Law",
+   "title": "Rayleigh & Ramsay — Periodic Table",
+   "formula_or_text": "1869 PERIODIC TABLE 1938 (He, Ne)",
+   "description": "A periodic table headed “1869 PERIODIC TABLE 1938”, with the noble gases helium and neon, and plaques for Rayleigh and Ramsay.",
+   "significance": "Rayleigh and Ramsay discovered the noble gases, adding a new column to Mendeleev’s 1869 table.",
+   "images": [
+    "IMG_9336.jpg",
+    "IMG_9337.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "gibbs-phase-rule",
+   "wall": "South",
+   "section": "Right of Center (Electronics & Chem)",
+   "category": "Equation & Law",
+   "title": "Gibbs’ Phase Rule",
+   "formula_or_text": "F = C + 2 − P",
+   "description": "A plaque labeled “GIBBS’ PHASE RULE”.",
+   "significance": "Relates the number of components and phases in a system to its degrees of freedom; a foundation of physical chemistry.",
+   "images": [
+    "IMG_9340.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "helmholtz",
+   "wall": "South",
+   "section": "Right of Center (Electronics & Chem)",
+   "category": "Figure",
+   "title": "Helmholtz — Electrolytic Theory & Resonator",
+   "formula_or_text": "",
+   "description": "Helmholtz, with his electrolytic theory and resonator.",
+   "significance": "Helmholtz worked across physics, physiology and acoustics; his resonator analyzed the parts of a sound.",
+   "images": [
+    "IMG_9337.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "kelvin",
+   "wall": "South",
+   "section": "Right of Center (Electronics & Chem)",
+   "category": "Figure",
+   "title": "Kelvin — Thermodynamics, Siphon Recorder, Magnetic Compass",
+   "formula_or_text": "",
+   "description": "Lord Kelvin, with thermodynamics, the siphon recorder and the magnetic compass.",
+   "significance": "Kelvin set the absolute temperature scale and made the transatlantic telegraph cable work.",
+   "images": [
+    "IMG_9337.jpg",
+    "IMG_9340.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "pasteur-edison-bell-marconi-curie",
+   "wall": "South",
+   "section": "Right of Center (Electronics & Chem)",
+   "category": "Figure",
+   "title": "Pasteur, Edison, Bell, Marconi & Marie Curie",
+   "formula_or_text": "",
+   "description": "Portraits of Pasteur, Edison, Bell (with a plaque “BELL TELEPHONE”), Marconi and Marie Curie.",
+   "significance": "Inventors and scientists whose work reached everyday life: germ theory, electric light, the telephone, radio and radioactivity. Marie Curie is one of the mural’s three women.",
+   "images": [
+    "IMG_9331.jpg",
+    "IMG_9328.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "cave-paintings-scripts",
+   "wall": "West",
+   "section": "Ancient Roots (NW Corner)",
+   "category": "Inscription",
+   "title": "Cave Paintings, Fire, Glass, Phoenician & Egyptian Scripts",
+   "formula_or_text": "",
+   "description": "Cave paintings, fire, glass, and Phoenician and Egyptian scripts at the northwest corner.",
+   "significance": "The beginning of recorded thought: image, writing and the first materials technologies.",
+   "images": [
+    "IMG_9373.jpg",
+    "IMG_9375.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "panta-rhei",
+   "wall": "West",
+   "section": "Ancient Roots (NW Corner)",
+   "category": "Inscription",
+   "title": "Greek Inscription “παντα ρει”",
+   "formula_or_text": "παντα ρει — “everything flows” (Heraclitus)",
+   "description": "Painted on a stone block directly above the uncial fragment “TOWARDS A M…”.",
+   "significance": "Heraclitus’ saying that everything is in flux, echoing the inscription’s “record of evolutionary change”.",
+   "images": [
+    "IMG_9380.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "pythagoras",
+   "wall": "West",
+   "section": "Ancient Roots (NW Corner)",
+   "category": "Equation & Law",
+   "title": "Pythagoras",
+   "formula_or_text": "c² = a² + b²;  πc² = πa² + πb²",
+   "description": "A figure works a geometric diagram on a tilted board.",
+   "significance": "The Pythagorean theorem, shown both in its square form and in an equivalent form with circles.",
+   "images": [
+    "IMG_9372.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "archimedes",
+   "wall": "West",
+   "section": "Ancient Roots (NW Corner)",
+   "category": "Equation & Law",
+   "title": "Archimedes",
+   "formula_or_text": "F = dgV",
+   "description": "A seated figure holds a sheet reading F = dgV, beside an Ionic column capital.",
+   "significance": "Archimedes’ principle: the buoyant force equals the weight of the fluid displaced.",
+   "images": [
+    "IMG_9374.jpg",
+    "IMG_9382.jpg",
+    "IMG_9378.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "euclid",
+   "wall": "West",
+   "section": "Ancient Roots (NW Corner)",
+   "category": "Equation & Law",
+   "title": "Euclid",
+   "formula_or_text": "AB/AK = AK/KB",
+   "description": "A geometric proportion on the sheets of the Greek group.",
+   "significance": "The “golden section” proportion from Euclid’s Elements.",
+   "images": [
+    "IMG_9381.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "heron-formula",
+   "wall": "West",
+   "section": "Ancient Roots (NW Corner)",
+   "category": "Equation & Law",
+   "title": "Heron’s Formula",
+   "formula_or_text": "S = √[s(s−a)(s−b)(s−c)]",
+   "description": "Heron’s formula among the Greek diagrams.",
+   "significance": "Finds the area of a triangle from the lengths of its three sides.",
+   "images": [
+    "IMG_9378.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "giordano-bruno",
+   "wall": "West",
+   "section": "Medieval & Renaissance",
+   "category": "Figure",
+   "title": "Giordano Bruno & Mythic Monsters",
+   "formula_or_text": "",
+   "description": "Giordano Bruno burning at the stake, with mythic monsters.",
+   "significance": "Symbolizes ignorance and persecution, the forces the inscription says progress triumphs over.",
+   "images": [
+    "IMG_9371.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "ptolemy",
+   "wall": "West",
+   "section": "Medieval & Renaissance",
+   "category": "Figure",
+   "title": "Ptolemy",
+   "formula_or_text": "",
+   "description": "A figure labeled “PTOLEMY”.",
+   "significance": "His earth-centered astronomy ruled for fourteen centuries before Copernicus and Galileo.",
+   "images": [
+    "IMG_9371.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "gutenberg-bacon-descartes",
+   "wall": "West",
+   "section": "Medieval & Renaissance",
+   "category": "Figure",
+   "title": "Gutenberg Press, Roger Bacon & Descartes",
+   "formula_or_text": "",
+   "description": "The Gutenberg press, Roger Bacon and Descartes.",
+   "significance": "Printing spread knowledge; Bacon argued for experiment; Descartes joined algebra and geometry.",
+   "images": [
+    "IMG_9369.jpg",
+    "IMG_9366.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "leonardo",
+   "wall": "West",
+   "section": "Medieval & Renaissance",
+   "category": "Figure",
+   "title": "Leonardo da Vinci",
+   "formula_or_text": "",
+   "description": "Leonardo holds sketches of his mechanical wings / flying machine.",
+   "significance": "The Renaissance engineer-artist, a fitting ancestor for a technical school.",
+   "images": [
+    "IMG_9369.jpg",
+    "IMG_9366.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "galileo",
+   "wall": "West",
+   "section": "Focal Hero #1: Galileo",
+   "category": "Figure",
+   "title": "Galileo Galilei",
+   "formula_or_text": "S = ½gt²",
+   "description": "Galileo peers through his telescope, compass in hand, with an hourglass and a sheet bearing his law of falling bodies.",
+   "significance": "One of the west wall’s two focal heroes: the founder of experimental physics and telescopic astronomy.",
+   "images": [
+    "IMG_9366.jpg",
+    "IMG_9369.jpg",
+    "IMG_9364.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "torricelli",
+   "wall": "West",
+   "section": "Focal Hero #1: Galileo",
+   "category": "Equation & Law",
+   "title": "Torricelli — Hydrodynamics",
+   "formula_or_text": "",
+   "description": "A plaque labeled “TORRICELLI HYDRODYNAMICS”.",
+   "significance": "Torricelli invented the barometer and studied the flow of fluids.",
+   "images": [
+    "IMG_9363.jpg",
+    "IMG_9364.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "guericke",
+   "wall": "West",
+   "section": "Focal Hero #1: Galileo",
+   "category": "Apparatus",
+   "title": "Guericke — Magdeburg Hemispheres & Air Pump",
+   "formula_or_text": "",
+   "description": "Guericke’s Magdeburg hemispheres and air pump.",
+   "significance": "Demonstrated the force of air pressure on a vacuum.",
+   "images": [
+    "IMG_9366.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "pascal-fermat",
+   "wall": "West",
+   "section": "Focal Hero #1: Galileo",
+   "category": "Equation & Law",
+   "title": "Pascal & Fermat — Theory of Probability",
+   "formula_or_text": "",
+   "description": "A plaque for Pascal and Fermat’s theory of probability.",
+   "significance": "Their 1654 letters founded the mathematics of chance.",
+   "images": [
+    "IMG_9366.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "stevin-brahe",
+   "wall": "West",
+   "section": "Focal Hero #1: Galileo",
+   "category": "Figure",
+   "title": "Stevin & Tycho Brahe",
+   "formula_or_text": "",
+   "description": "Plaques and portraits for Stevin and Tycho Brahe.",
+   "significance": "Stevin worked in statics and decimals; Brahe made the precise observations Kepler used.",
+   "images": [
+    "IMG_9366.jpg",
+    "IMG_9369.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "kepler",
+   "wall": "West",
+   "section": "Focal Hero #1: Galileo",
+   "category": "Equation & Law",
+   "title": "Kepler — Laws of Planetary Motion",
+   "formula_or_text": "LAW OF EQUAL AREAS",
+   "description": "A plaque labeled “LAW OF EQUAL AREAS” with an orbit diagram.",
+   "significance": "A planet sweeps out equal areas in equal times, Kepler’s second law.",
+   "images": [
+    "IMG_9354.jpg",
+    "IMG_9355.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "charles-law",
+   "wall": "West",
+   "section": "Focal Hero #1: Galileo",
+   "category": "Equation & Law",
+   "title": "Charles’s Law",
+   "formula_or_text": "",
+   "description": "A plaque labeled “CHARLES’S LAW”.",
+   "significance": "At constant pressure, a gas expands in proportion to its temperature.",
+   "images": [
+    "IMG_9363.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "napier",
+   "wall": "West",
+   "section": "Focal Hero #1: Galileo",
+   "category": "Equation & Law",
+   "title": "Napier’s Logarithms",
+   "formula_or_text": "",
+   "description": "A book spine labeled “LOGARITHMS”.",
+   "significance": "Logarithms turned multiplication into addition and powered calculation for three centuries.",
+   "images": [
+    "IMG_9354.jpg",
+    "IMG_9363.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "newton",
+   "wall": "West",
+   "section": "Focal Hero #2: Newton",
+   "category": "Figure",
+   "title": "Isaac Newton",
+   "formula_or_text": "",
+   "description": "Newton holds a glass prism dispersing white light.",
+   "significance": "The west wall’s second focal hero: optics, mechanics and gravitation.",
+   "images": [
+    "IMG_9361.jpg",
+    "IMG_9359.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "laws-of-motion-west",
+   "wall": "West",
+   "section": "Focal Hero #2: Newton",
+   "category": "Equation & Law",
+   "title": "Laws of Motion (1, 2, 3)",
+   "formula_or_text": "",
+   "description": "A plaque beside Newton.",
+   "significance": "Newton’s three laws of motion, the foundation of classical mechanics.",
+   "images": [
+    "IMG_9359.jpg",
+    "IMG_9361.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "gravitation",
+   "wall": "West",
+   "section": "Focal Hero #2: Newton",
+   "category": "Equation & Law",
+   "title": "Law of Gravitation",
+   "formula_or_text": "F = G mm′/r²",
+   "description": "A plaque beside Newton.",
+   "significance": "Every mass attracts every other with a force that falls off with the square of the distance.",
+   "images": [
+    "IMG_9359.jpg",
+    "IMG_9361.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "chemists-newton",
+   "wall": "West",
+   "section": "Focal Hero #2: Newton",
+   "category": "Figure",
+   "title": "Lavoisier, Scheele, Priestley & Cavendish",
+   "formula_or_text": "Scheele: Glycerin",
+   "description": "Plaques and portraits for the founders of modern chemistry beside Newton.",
+   "significance": "Lavoisier, Scheele, Priestley and Cavendish identified oxygen, hydrogen and the conservation of mass.",
+   "images": [
+    "IMG_9359.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "huygens",
+   "wall": "West",
+   "section": "18th–19th C. Pioneers",
+   "category": "Equation & Law",
+   "title": "Huygens — Centrifugal Force, Pendulum Clock, Ether",
+   "formula_or_text": "",
+   "description": "A plaque labeled “HUYGHENS” with centrifugal force, pendulum clock and ether.",
+   "significance": "Huygens built the first accurate pendulum clock and proposed the wave theory of light.",
+   "images": [
+    "IMG_9358.jpg",
+    "IMG_9359.jpg",
+    "IMG_9357.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "tyndall-joule",
+   "wall": "West",
+   "section": "18th–19th C. Pioneers",
+   "category": "Equation & Law",
+   "title": "Tyndall & Joule — Mechanical Equivalent of Heat",
+   "formula_or_text": "",
+   "description": "Plaques labeled “TYNDALL” and “JOULE”.",
+   "significance": "Joule showed that heat and mechanical work are interchangeable.",
+   "images": [
+    "IMG_9357.jpg",
+    "IMG_9358.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "papin-digestor",
+   "wall": "West",
+   "section": "18th–19th C. Pioneers",
+   "category": "Apparatus",
+   "title": "Papin Digestor",
+   "formula_or_text": "",
+   "description": "A plaque labeled “PAPIN DIGESTOR”.",
+   "significance": "Papin’s steam digester, a pressure cooker with a safety valve, led toward the steam engine.",
+   "images": [
+    "IMG_9357.jpg",
+    "IMG_9358.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "watt-newcomen",
+   "wall": "West",
+   "section": "18th–19th C. Pioneers",
+   "category": "Apparatus",
+   "title": "Watt & Newcomen Steam Engines",
+   "formula_or_text": "",
+   "description": "Plaques labeled “JAMES WATT’S STEAM ENGINE” and “NEWCOMEN’S STEAM ENGINE”, with engine models.",
+   "significance": "The engines that powered the Industrial Revolution.",
+   "images": [
+    "IMG_9351.jpg",
+    "IMG_9358.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "foucault",
+   "wall": "West",
+   "section": "18th–19th C. Pioneers",
+   "category": "Apparatus",
+   "title": "Foucault’s Pendulum",
+   "formula_or_text": "",
+   "description": "A plaque labeled for Foucault’s pendulum.",
+   "significance": "Demonstrated the rotation of the earth.",
+   "images": [
+    "IMG_9355.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "dalton",
+   "wall": "West",
+   "section": "18th–19th C. Pioneers",
+   "category": "Equation & Law",
+   "title": "John Dalton — Atomic Theory & Partial Pressure",
+   "formula_or_text": "PV = V(p1+p2+p3)",
+   "description": "Dalton reads from a sheet listing laws of definite and multiple proportions and partial pressure.",
+   "significance": "Dalton’s atomic theory and law of partial pressures.",
+   "images": [
+    "IMG_9352.jpg",
+    "IMG_9349.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "gay-lussac-humboldt-herschel",
+   "wall": "West",
+   "section": "18th–19th C. Pioneers",
+   "category": "Figure",
+   "title": "Gay-Lussac, Humboldt & Herschel",
+   "formula_or_text": "",
+   "description": "Portraits in the gallery of 18th–19th century pioneers.",
+   "significance": "Gas laws, scientific exploration and astronomy.",
+   "images": [
+    "IMG_9348.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "gauss",
+   "wall": "West",
+   "section": "18th–19th C. Pioneers",
+   "category": "Figure",
+   "title": "Gauss — Disquisitiones Arithmeticae",
+   "formula_or_text": "",
+   "description": "Gauss in a cap, with a sheet headed “DISQUISITIONES ARITHMETICAE”.",
+   "significance": "Gauss’s 1801 book founded modern number theory.",
+   "images": [
+    "IMG_9348.jpg",
+    "IMG_9353.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "euler-lagrange-leibniz",
+   "wall": "West",
+   "section": "18th–19th C. Pioneers",
+   "category": "Figure",
+   "title": "Euler, Lagrange & Leibniz",
+   "formula_or_text": "",
+   "description": "Plaques labeled “EULER” and “LAGRANGE”, with Leibniz.",
+   "significance": "Mathematicians who built calculus and analytical mechanics.",
+   "images": [
+    "IMG_9348.jpg",
+    "IMG_9353.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "coulomb",
+   "wall": "West",
+   "section": "18th–19th C. Pioneers",
+   "category": "Equation & Law",
+   "title": "Coulomb’s Law",
+   "formula_or_text": "F = Q1×Q2/r²",
+   "description": "A plaque labeled “COULOMB’S LAWS”.",
+   "significance": "The force between two electric charges, an inverse-square law like gravity.",
+   "images": [
+    "IMG_9349.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "electricity-pioneers",
+   "wall": "West",
+   "section": "18th–19th C. Pioneers",
+   "category": "Figure",
+   "title": "Volta, Ohm, Galvani, Ampère, Kirchhoff, Fresnel & Faraday",
+   "formula_or_text": "Ohm: I = E/R",
+   "description": "Portraits and plaques of the pioneers of electricity, with Faraday among them.",
+   "significance": "The battery, Ohm’s law, electric currents and circuits, light waves and electromagnetic induction.",
+   "images": [
+    "IMG_9348.jpg",
+    "IMG_9349.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "musical-excerpt",
+   "wall": "West",
+   "section": "Curved Spandrel",
+   "category": "Music & Literature",
+   "title": "Unidentified Musical Excerpt",
+   "formula_or_text": "Treble clef • 3/4 time • two flats (B♭ major / G minor)",
+   "description": "A short musical phrase flanked by sound / sine wave diagrams.",
+   "significance": "Places music alongside physics as a product of the human mind; the source of the excerpt has not been identified.",
+   "images": [
+    "IMG_9343.jpg"
+   ],
+   "image_match": "reference"
+  },
+  {
+   "id": "banners",
+   "wall": "West",
+   "section": "Curved Spandrel",
+   "category": "Music & Literature",
+   "title": "Banners of the Arts",
+   "formula_or_text": "SHAKESPEARE • VOLTAIRE • BEETHOVEN • MOZART • BACH",
+   "description": "Banners naming writers and composers along the curved spandrel.",
+   "significance": "Includes literature and music in the history of the creative mind.",
+   "images": [
+    "IMG_9345.jpg",
+    "IMG_9346.jpg",
+    "IMG_9341.jpg"
+   ],
+   "image_match": "visual"
+  },
+  {
+   "id": "radiation",
+   "wall": "West",
+   "section": "Curved Spandrel",
+   "category": "Equation & Law",
+   "title": "Alpha, Beta & Gamma Rays",
+   "formula_or_text": "α, β, γ — “Alpha Particle Collision”",
+   "description": "Radiation diagrams for the three types of rays and an alpha particle collision.",
+   "significance": "The three kinds of radioactivity, the tools that opened the atom to study.",
+   "images": [
+    "IMG_9342.jpg",
+    "IMG_9343.jpg"
+   ],
+   "image_match": "reference"
+  }
+ ]
+}

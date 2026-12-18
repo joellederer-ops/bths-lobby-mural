@@ -1,0 +1,131 @@
+filename,detected_lines,applied_angle_deg,action,note
+IMG_9269.jpg,2,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9270.jpg,0,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9271.jpg,2,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9272.jpg,2,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9273.jpg,4,10.71,warped,
+IMG_9274.jpg,4,0.0,skipped,lines not spread across the frame
+IMG_9275.jpg,3,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9276.jpg,0,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9277.jpg,0,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9278.jpg,4,0.0,skipped,no structural lines on both sides of the frame
+IMG_9279.jpg,5,11.45,warped,
+IMG_9280.jpg,6,8.78,warped,
+IMG_9281.jpg,5,0.0,skipped,"lines disagree (67% agree; likely artwork, not architecture)"
+IMG_9282.jpg,3,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9283.jpg,2,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9284.jpg,3,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9285.jpg,7,0.0,skipped,lines not spread across the frame
+IMG_9286.jpg,9,10.08,warped,
+IMG_9287.jpg,3,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9288.jpg,6,7.02,warped,
+IMG_9289.jpg,4,0.0,skipped,no structural lines on both sides of the frame
+IMG_9290.jpg,14,6.11,warped,
+IMG_9291.jpg,11,0.0,skipped,"estimated -26.56 deg: lines spread apart upward, impossible for a photo taken looking up"
+IMG_9292.jpg,20,0.0,skipped,no structural lines on both sides of the frame
+IMG_9293.jpg,9,0.0,skipped,"lines disagree (60% agree; likely artwork, not architecture)"
+IMG_9294.jpg,0,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9295.jpg,14,0.0,skipped,"lines disagree (59% agree; likely artwork, not architecture)"
+IMG_9296.jpg,15,0.0,skipped,"lines do not lean inward on both sides (left 0.000, right -0.051); likely artwork"
+IMG_9297.jpg,18,0.0,skipped,already straight (-0.23 deg)
+IMG_9298.jpg,14,0.0,skipped,"lines do not lean inward on both sides (left -0.050, right -0.065); likely artwork"
+IMG_9299.jpg,6,0.0,skipped,already straight (-0.00 deg)
+IMG_9300.jpg,14,0.0,skipped,"lines disagree (55% agree; likely artwork, not architecture)"
+IMG_9301.jpg,6,0.0,skipped,no structural lines on both sides of the frame
+IMG_9302.jpg,7,0.0,skipped,no structural lines on both sides of the frame
+IMG_9303.jpg,9,0.0,skipped,"estimated 13.80 deg: above the 12 deg limit, unreliable"
+IMG_9304.jpg,7,0.0,skipped,"estimated -15.26 deg: lines spread apart upward, impossible for a photo taken looking up"
+IMG_9305.jpg,0,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9306.jpg,0,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9307.jpg,5,0.0,skipped,no structural lines on both sides of the frame
+IMG_9308.jpg,7,6.64,warped,
+IMG_9309.jpg,3,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9310.jpg,1,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9311.jpg,1,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9312.jpg,1,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9313.jpg,0,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9314.jpg,0,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9315.jpg,0,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9316.jpg,1,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9317.jpg,1,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9318.jpg,5,0.0,skipped,lines not spread across the frame
+IMG_9319.jpg,0,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9320.jpg,0,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9321.jpg,0,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9322.jpg,3,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9323.jpg,1,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9324.jpg,4,0.0,skipped,"estimated 21.36 deg: above the 12 deg limit, unreliable"
+IMG_9325.jpg,11,6.53,warped,
+IMG_9326.jpg,5,0.0,skipped,"estimated 12.76 deg: above the 12 deg limit, unreliable"
+IMG_9327.jpg,1,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9328.jpg,6,11.81,warped,
+IMG_9329.jpg,7,0.0,skipped,"estimated 13.29 deg: above the 12 deg limit, unreliable"
+IMG_9330.jpg,1,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9331.jpg,4,0.0,skipped,lines not spread across the frame
+IMG_9332.jpg,4,0.0,skipped,lines not spread across the frame
+IMG_9333.jpg,0,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9334.jpg,1,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9335.jpg,2,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9336.jpg,1,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9337.jpg,0,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9338.jpg,1,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9339.jpg,0,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9340.jpg,1,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9341.jpg,3,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9342.jpg,2,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9343.jpg,2,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9344.jpg,1,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9345.jpg,1,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9346.jpg,4,0.0,skipped,lines not spread across the frame
+IMG_9347.jpg,6,0.0,skipped,lines not spread across the frame
+IMG_9348.jpg,1,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9349.jpg,2,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9350.jpg,6,0.0,skipped,lines not spread across the frame
+IMG_9351.jpg,3,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9352.jpg,0,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9353.jpg,1,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9354.jpg,3,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9355.jpg,5,0.0,skipped,"lines disagree (57% agree; likely artwork, not architecture)"
+IMG_9356.jpg,4,0.0,skipped,"estimated 21.35 deg: above the 12 deg limit, unreliable"
+IMG_9357.jpg,6,0.0,skipped,"estimated 13.70 deg: above the 12 deg limit, unreliable"
+IMG_9358.jpg,1,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9359.jpg,3,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9360.jpg,1,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9361.jpg,4,0.0,skipped,"estimated 25.86 deg: above the 12 deg limit, unreliable"
+IMG_9362.jpg,6,0.0,skipped,"lines disagree (60% agree; likely artwork, not architecture)"
+IMG_9363.jpg,3,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9364.jpg,2,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9365.jpg,5,0.0,skipped,"estimated -6.19 deg: lines spread apart upward, impossible for a photo taken looking up"
+IMG_9366.jpg,6,0.0,skipped,"lines disagree (56% agree; likely artwork, not architecture)"
+IMG_9367.jpg,7,0.0,skipped,"estimated -5.74 deg: lines spread apart upward, impossible for a photo taken looking up"
+IMG_9368.jpg,4,0.0,skipped,"estimated -42.52 deg: lines spread apart upward, impossible for a photo taken looking up"
+IMG_9369.jpg,3,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9370.jpg,4,0.0,skipped,lines not spread across the frame
+IMG_9371.jpg,1,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9372.jpg,5,0.0,skipped,"lines disagree (50% agree; likely artwork, not architecture)"
+IMG_9373.jpg,4,0.0,skipped,lines not spread across the frame
+IMG_9374.jpg,0,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9375.jpg,1,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9376.jpg,0,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9377.jpg,2,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9378.jpg,10,0.0,skipped,"lines disagree (50% agree; likely artwork, not architecture)"
+IMG_9379.jpg,12,0.0,skipped,"estimated 22.29 deg: above the 12 deg limit, unreliable"
+IMG_9380.jpg,4,0.0,skipped,"estimated -10.68 deg: lines spread apart upward, impossible for a photo taken looking up"
+IMG_9381.jpg,0,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9382.jpg,17,0.0,skipped,"estimated 25.69 deg: above the 12 deg limit, unreliable"
+IMG_9383.jpg,7,0.0,skipped,"lines do not lean inward on both sides (left 0.000, right -0.014); likely artwork"
+IMG_9384.jpg,5,0.0,skipped,lines not spread across the frame
+IMG_9385.jpg,5,0.0,skipped,lines not spread across the frame
+IMG_9386.jpg,0,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9387.jpg,0,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9388.jpg,2,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9389.jpg,5,0.0,skipped,lines not spread across the frame
+IMG_9390.jpg,6,0.0,skipped,lines not spread across the frame
+IMG_9391.jpg,0,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9392.jpg,0,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9393.jpg,2,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9394.jpg,1,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9395.jpg,0,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9396.jpg,0,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9397.jpg,0,0.0,skipped,fewer than 4 strong near-vertical lines
+IMG_9398.jpg,5,0.0,skipped,lines not spread across the frame

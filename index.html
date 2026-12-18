@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brooklyn Tech lobby mural</title>
+<meta name="claude:search" content="An interactive archive of Maxwell W. Starr's 1930s lobby mural at Brooklyn Technical High School, The History of Mankind in Terms of Mental and Physical Labor. Visitors search and filter every figure, equation, apparatus, inscription and hidden detail wall by wall, using a clickable floor plan, and open close-up photographs in a zoomable lightbox. Styled like a museum guide in the mural's sienna tones, with the green-and-gold uncial inscription ribbon.">
+<meta name="description" content="Wall-by-wall guide to the Brooklyn Technical High School lobby mural by Maxwell W. Starr (1934–1941): figures, equations, inscriptions, hidden details and 130 photographs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=Uncial+Antiqua&family=STIX+Two+Text:ital@0;1&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="band hero" id="top">
+  <div>
+    <h1>The History of Mankind in Terms of Mental and Physical Labor</h1>
+    <p class="by">Maxwell W. Starr · Main Lobby, Brooklyn Technical High School · 1934–1941</p>
+    <dl class="facts">
+      <div><dt>Fee, PWAP / WPA</dt><dd><span class="big">$609</span></dd></div>
+      <div><dt>Painted</dt><dd><span class="big">1934–35</span></dd></div>
+      <div><dt>Conserved</dt><dd><span class="big">1997</span></dd></div>
+    </dl>
+    <p class="quote">“Why portray the history of man’s achievement in science without showing man, too?”<cite>Principal Albert L. Colston</cite></p>
+    <p><a class="cta" href="#archive">Explore the mural wall by wall</a></p>
+  </div>
+  <figure>
+    <button type="button" data-open="IMG_9294.jpg" aria-label="Open photo of The Thinker">
+      <img src="thumbs/IMG_9294.jpg" alt="The Thinker, a furrowed-brow figure with drafting triangle and compass, painted above the north-wall fireplace" width="600" height="450">
+    </button>
+    <figcaption>“The Thinker,” the mural’s point of origin, above the north-wall fireplace.</figcaption>
+  </figure>
+</header>
+
+<nav class="top" aria-label="Sections">
+  <div class="wrap">
+    <a href="#ribbon">Inscription</a>
+    <a href="#archive">Archive</a>
+    <a href="#north-wall">North</a>
+    <a href="#east-wall">East</a>
+    <a href="#west-wall">West</a>
+    <a href="#south-wall">South</a>
+    <a href="#history">History</a>
+    <a href="#gallery">Photos</a>
+  </div>
+</nav>
+
+<section class="band ribbon-band" id="ribbon">
+  <div class="wrap">
+    <h2>The lower-border inscription</h2>
+    <p>A green-and-gold ribbon of uncial lettering runs beneath the painting around all four walls. It begins on the east side of the north wall and ends with “superstition” on its west side.</p>
+    <div class="ribbon">
+      <p><small>Part one</small>Thus by the union of mind &amp; matter man learns to harness the natural forces</p>
+      <p><small>Part two</small>Becomes master of the machine and with freedom he holds within his hands power over his destiny</p>
+      <p><small>Part three</small>The progress of mans creative mind is a record of evolutionary change by means of observation analysis &amp; synthesis towards a more enlightened civilization triumphant over ignorance &amp; superstition</p>
+    </div>
+    <div class="strip" id="ribbonStrip" aria-label="Photos of the inscription"></div>
+  </div>
+</section>
+
+<section class="band" id="archive">
+  <div class="wrap explore">
+    <aside class="plan">
+      <h2>The archive</h2>
+      <svg viewBox="0 0 300 300" role="group" aria-label="Lobby floor plan. Choose a wall.">
+        <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+        <rect class="floor" x="40" y="40" width="220" height="220"/>
+        <g class="wall" data-wall="North" tabindex="0" role="button" aria-label="North wall"><rect x="40" y="14" width="220" height="40" rx="4"/><text x="150" y="39" text-anchor="middle">North · Origin</text></g>
+        <g class="wall" data-wall="West" tabindex="0" role="button" aria-label="West wall"><rect x="14" y="64" width="40" height="172" rx="4"/><text x="34" y="150" text-anchor="middle" transform="rotate(-90 34 150)">West · Mental</text></g>
+        <g class="wall" data-wall="East" tabindex="0" role="button" aria-label="East wall"><rect x="246" y="64" width="40" height="172" rx="4"/><text x="266" y="150" text-anchor="middle" transform="rotate(90 266 150)">East · Physical</text></g>
+        <g class="wall" data-wall="South" tabindex="0" role="button" aria-label="South wall"><rect x="40" y="246" width="220" height="40" rx="4"/><text x="150" y="271" text-anchor="middle">South · Synthesis</text></g>
+        <path class="arrow" d="M120 70 Q80 90 80 140"/>
+        <path class="arrow" d="M180 70 Q220 90 220 140"/>
+        <path class="arrow" d="M80 165 Q80 215 125 232"/>
+        <path class="arrow" d="M220 165 Q220 215 175 232"/>
+        <text class="note" x="150" y="140" text-anchor="middle">mind</text>
+        <text class="note" x="150" y="156" text-anchor="middle">+ matter</text>
+      </svg>
+      <p>The story starts at the north fireplace, splits into mental labor (west) and physical labor (east), and meets above the south-wall doors. Choose a wall to filter; choose it again to show all.</p>
+    </aside>
+    <div>
+      <label for="q" class="count" style="display:block;margin:0 0 6px">Search names, formulas and descriptions</label>
+      <input id="q" class="search" type="search" placeholder="Try Galileo, E = mc², swastika, Bach" autocomplete="off">
+      <div class="pills" id="wallPills" aria-label="Filter by wall"></div>
+      <details class="more" id="more"><summary>Filter by type</summary><div class="pills" id="catPills" aria-label="Filter by category"></div></details>
+      <p class="count" id="count" aria-live="polite"></p>
+      <div id="list"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band essay" id="history">
+  <div class="wrap">
+    <h2>History, technique and conservation</h2>
+    <div class="cols">
+      <div>
+        <p>In 1934, during the height of the Great Depression (with 16 million Americans on relief and 11 million unemployed), Brooklyn Technical High School stood completed at a cost of $5 million but could not open because New York City lacked funds for furniture. On April 9, 1934, a federal loan of over $2 million enabled the city to open 17 schools, including Brooklyn Tech. Maxwell W. Starr (born Minsk, 1901) was hired under the Public Works of Art Project (PWAP) and Works Progress Administration (WPA) to paint the main lobby mural for a fee of $609, spending six to nine months in research and consultation with scientists, teachers and engineers. Proposed companion murals on communication and transportation for the surrounding corridors were rejected by the NYC Art Commission.</p>
+        <p>Principal Albert L. Colston rejected an earlier muralist who proposed painting only scientific instruments; he wanted human figures. The work was first presented on May 24, 1934 as <i>Mental and Physical Power</i>, later shortened to <i>The History of Power</i>.</p>
+        <h3>Artistic lineage</h3>
+        <p>Stylistically, Starr combined compressed Roman and Medieval upward-tilted space with the influence of Thomas Hart Benton, Diego Rivera (especially <i>Detroit Industry</i>, 1932, and the destroyed Rockefeller Center mural, 1933), Art Deco simplification, Social Realism and Precisionism. Unlike Rivera’s dual view of technology (showing both vaccinations and poison gas), Starr presents an unbridled 1930s celebration of science, engineering and human progress. His mural includes three women and several people of color: limited by contemporary standards, yet progressive or even radical for a 1934 public commission.</p>
+      </div>
+      <div>
+        <h3 style="margin-top:0">Technique</h3>
+        <p>Designs were transferred to the wall in November 1934 using a slide projector, painted in oil on canvas, and affixed with lead white. Press reports note three artists working during preparation and Starr painting “bracketed by two assistants on the south wall.”</p>
+        <h3>Timeline</h3>
+        <ol class="steps">
+          <li><b>Apr 9, 1934</b><span>Federal loan of over $2 million lets the city open 17 schools, Brooklyn Tech among them.</span></li>
+          <li><b>May 24, 1934</b><span>Design presented as <i>Mental and Physical Power</i>.</span></li>
+          <li><b>Nov 1934</b><span>Designs projected onto the wall; painting begins.</span></li>
+          <li><b>1934–35</b><span>Primary painting, oil on canvas.</span></li>
+          <li><b>Nov 12, 1941</b><span>Final approval.</span></li>
+          <li><b>Jul–Aug 1997</b><span>Full conservation, funded by the Brooklyn Tech Alumni Association and the Municipal Art Society’s Adopt-A-Mural Program.</span></li>
+        </ol>
+        <h3>The 1997 conservation</h3>
+        <p>Conservators cleaned the canvas inch by inch with water and mild solvent, filled canvas losses, secured delaminated lower edges, applied reversible inpainting, and varnished the surface.</p>
+        <p class="meta">Primary source: <i>Brooklyn Tech’s Magnificent Mural</i> by Gregory William Frux ’76 (1997 conservation booklet).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="gallery">
+  <div class="wrap">
+    <h2>Photographs</h2>
+    <p class="count">A walk around the lobby in sequence: wide views first, then close-ups. <span id="galN"></span> distinct views from 130 shots, with near-duplicate angles left out. Tap a photo to open it full size; use the arrow keys to move through them.</p>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <p>Main Lobby, Brooklyn Technical High School, 29 Fort Greene Place, Brooklyn, NY 11217.</p>
+    <p id="imgnote"></p>
+  </div>
+</footer>
+
+<dialog class="lb" id="lb" aria-label="Photo viewer">
+  <button class="x" type="button" id="lbClose" aria-label="Close">✕</button>
+  <div class="stage" id="lbStage"><img id="lbImg" alt=""></div>
+  <div class="bar">
+    <button type="button" id="lbPrev" aria-label="Previous photo">‹</button>
+    <p id="lbCap"></p>
+    <button type="button" id="lbNext" aria-label="Next photo">›</button>
+  </div>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
