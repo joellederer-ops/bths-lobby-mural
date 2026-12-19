@@ -41,16 +41,16 @@ E("heron-aeolipile", N, sec, APP, "Heron’s Aeolipile", "",
   "The first recorded device to turn steam into rotary motion, a distant ancestor of the steam engines on the east and west walls.",
   [9376])
 E("border-superstition", N, sec, INS, "Uncial Border Fragment: “…SUPERSTITION”", "…SUPERSTITION",
-  "The closing word of the lower-border inscription, reached where the ribbon meets the north wall on its western side.",
+  "The closing words of the lower-border inscription, “…ignorance & superstition”, painted just to the left of the Thinker.",
   "The inscription ends on the word the whole mural argues against: progress triumphant over ignorance and superstition.",
-  [9290, 9289])
+  [9293])
 sec = "Right Flank (to East)"
 E("prehistoric-hunting", N, sec, FIG, "Prehistoric Hunting & the Discovery of Fire", "",
-  "Prehistoric hunters with club and bow, and the discovery of fire.",
+  "Prehistoric hunters with club and bow. The fire-making scene is painted just to the left of the Thinker (IMG_9293).",
   "Opens the transition to Physical Labor: human power begins with muscle, simple tools and fire.",
-  [9295, 9296])
-E("egyptian-labor", N, sec, FIG, "Egyptian Slave Labor Vignette", "",
-  "A vignette of forced labor in ancient Egypt.",
+  [9296, 9293])
+E("egyptian-labor", N, sec, FIG, "Egyptian Labor Vignette", "",
+  "Laborers straining at timbers beneath a pyramid; nearby, pyramids and the Sphinx on the skyline and a kneeling figure in an Egyptian headcloth. The 1997 booklet calls the scene slave labor.",
   "Shows physical labor before machines, done by human force under compulsion.",
   [9297, 9298])
 E("draft-animals", N, sec, FIG, "Domestication of Draft Animals", "",
@@ -58,9 +58,9 @@ E("draft-animals", N, sec, FIG, "Domestication of Draft Animals", "",
   "The first step in multiplying human muscle: borrowing the strength of animals.",
   [9297, 9298])
 E("border-union", N, sec, INS, "Uncial Border Fragment: “…BY THE UNION OF…”", "…BY THE UNION OF…",
-  "The opening words of the lower-border inscription, where the ribbon begins on the east side of the north wall.",
+  "The opening words of the lower-border inscription, “Thus by the union of mind…”, painted just to the right of the Thinker.",
   "“Thus by the union of mind & matter” states the mural’s thesis at the start of the ribbon.",
-  [9298, 9299])
+  [9295])
 
 # ---------------- EAST WALL — Physical Labor ----------------
 sec = "Early Mechanical Age"
@@ -68,8 +68,8 @@ E("simple-machines", EA, sec, APP, "Pulley, Rollers & Wheel", "",
   "Fundamental simple machines multiplying human muscle force.",
   "The mechanical basis of everything that follows on the east wall: force multiplied by leverage, rolling and rotation.",
   [9299, 9300])
-E("windmill-sailboat", EA, sec, APP, "Windmill & Sailboat", "",
-  "The transition from muscle to wind power via the windmill and the sailboat.",
+E("windmill-sailboat", EA, sec, APP, "Windmill", "",
+  "A windmill near the top of the corner, with men straining at a beam below: the transition from muscle to wind power. (No sailboat can be seen in the photographs.)",
   "The first harnessing of a natural force, in the words of the inscription, beyond human and animal strength.",
   [9299, 9300])
 sec = "Left of Archway"
@@ -262,33 +262,33 @@ E("kelvin", S, sec, FIG, "Kelvin — Thermodynamics, Siphon Recorder, Magnetic C
   "Kelvin set the absolute temperature scale and made the transatlantic telegraph cable work.",
   [9337, 9340])
 E("pasteur-edison-bell-marconi-curie", S, sec, FIG, "Pasteur, Edison, Bell, Marconi & Marie Curie", "",
-  "Portraits of Pasteur, Edison, Bell (with a plaque “BELL TELEPHONE”), Marconi and Marie Curie.",
-  "Inventors and scientists whose work reached everyday life: germ theory, electric light, the telephone, radio and radioactivity. Marie Curie is one of the mural’s three women.",
+  "Cards labeled “BELL TELEPHONE”, “MARCONI WIRELESS TELE[GRAPH]”, “EDISON EFFECT” and one ending “…STEUR” (presumably Pasteur) near a card reading “Hydrophobia · Anthrax”. A woman holding a flask has no painted name; she may be meant for Marie Curie, but that rests only on her appearance.",
+  "Inventors and scientists whose work reached everyday life: germ theory, the electric bulb, the telephone, radio and radioactivity.",
   [9330, 9331, 9334, 9335, 9332, 9328])
 
 # ---------------- WEST WALL — Mental Labor ----------------
-sec = "Ancient Roots (NW Corner)"
-E("cave-paintings-scripts", W, sec, INS, "Cave Paintings, Fire, Glass, Phoenician & Egyptian Scripts", "",
+sec = "West End: Ancient Roots"
+E("cave-paintings-scripts", N, sec, INS, "Cave Paintings, Fire, Glass, Phoenician & Egyptian Scripts", "",
   "Cave paintings, fire, glass, and Phoenician and Egyptian scripts at the northwest corner.",
   "The beginning of recorded thought: image, writing and the first materials technologies.",
   [9373, 9375])
-E("panta-rhei", W, sec, INS, "Greek Inscription “παντα ρει”", "παντα ρει — “everything flows” (Heraclitus)",
+E("panta-rhei", N, sec, INS, "Greek Inscription “παντα ρει”", "παντα ρει — “everything flows” (Heraclitus)",
   "Painted on a stone block directly above the uncial fragment “TOWARDS A M…”.",
   "Heraclitus’ saying that everything is in flux, echoing the inscription’s “record of evolutionary change”.",
   [9380])
-E("pythagoras", W, sec, EQ, "Pythagoras", "c² = a² + b²;  πc² = πa² + πb²",
+E("pythagoras", N, sec, EQ, "Pythagoras", "c² = a² + b²;  πc² = πa² + πb²",
   "A figure works a geometric diagram on a tilted board.",
   "The Pythagorean theorem, shown both in its square form and in an equivalent form with circles.",
   [9372, 9377])
-E("archimedes", W, sec, EQ, "Archimedes", "F = dgV",
+E("archimedes", N, sec, EQ, "Archimedes", "F = dgV",
   "A seated figure holds a sheet reading F = dgV, beside an Ionic column capital.",
   "Archimedes’ principle: the buoyant force equals the weight of the fluid displaced.",
   [9374, 9382, 9378])
-E("euclid", W, sec, EQ, "Euclid", "AB/AK = AK/KB",
+E("euclid", N, sec, EQ, "Euclid", "AB/AK = AK/KB",
   "A geometric proportion with its circle-and-triangle construction, on the same sheet as Heron’s formula in the Greek group.",
   "Euclid’s “extreme and mean ratio”, later called the golden section.",
   [9378, 9379])
-E("heron-formula", W, sec, EQ, "Heron’s Formula", "S = √[s(s−a)(s−b)(s−c)]",
+E("heron-formula", N, sec, EQ, "Heron’s Formula", "S = √[s(s−a)(s−b)(s−c)]",
   "Heron’s formula among the Greek diagrams.",
   "Finds the area of a triangle from the lengths of its three sides.",
   [9378, 9379])

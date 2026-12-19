@@ -170,11 +170,10 @@
    "category": "Inscription",
    "title": "Uncial Border Fragment: “…SUPERSTITION”",
    "formula_or_text": "…SUPERSTITION",
-   "description": "The closing word of the lower-border inscription, reached where the ribbon meets the north wall on its western side.",
+   "description": "The closing words of the lower-border inscription, “…ignorance & superstition”, painted just to the left of the Thinker.",
    "significance": "The inscription ends on the word the whole mural argues against: progress triumphant over ignorance and superstition.",
    "images": [
-    "IMG_9290.jpg",
-    "IMG_9289.jpg"
+    "IMG_9293.jpg"
    ],
    "image_match": "visual"
   },
@@ -185,11 +184,11 @@
    "category": "Figure",
    "title": "Prehistoric Hunting & the Discovery of Fire",
    "formula_or_text": "",
-   "description": "Prehistoric hunters with club and bow, and the discovery of fire.",
+   "description": "Prehistoric hunters with club and bow. The fire-making scene is painted just to the left of the Thinker (IMG_9293).",
    "significance": "Opens the transition to Physical Labor: human power begins with muscle, simple tools and fire.",
    "images": [
-    "IMG_9295.jpg",
-    "IMG_9296.jpg"
+    "IMG_9296.jpg",
+    "IMG_9293.jpg"
    ],
    "image_match": "visual"
   },
@@ -198,9 +197,9 @@
    "wall": "North",
    "section": "Right Flank (to East)",
    "category": "Figure",
-   "title": "Egyptian Slave Labor Vignette",
+   "title": "Egyptian Labor Vignette",
    "formula_or_text": "",
-   "description": "A vignette of forced labor in ancient Egypt.",
+   "description": "Laborers straining at timbers beneath a pyramid; nearby, pyramids and the Sphinx on the skyline and a kneeling figure in an Egyptian headcloth. The 1997 booklet calls the scene slave labor.",
    "significance": "Shows physical labor before machines, done by human force under compulsion.",
    "images": [
     "IMG_9298.jpg"
@@ -228,11 +227,10 @@
    "category": "Inscription",
    "title": "Uncial Border Fragment: “…BY THE UNION OF…”",
    "formula_or_text": "…BY THE UNION OF…",
-   "description": "The opening words of the lower-border inscription, where the ribbon begins on the east side of the north wall.",
+   "description": "The opening words of the lower-border inscription, “Thus by the union of mind…”, painted just to the right of the Thinker.",
    "significance": "“Thus by the union of mind & matter” states the mural’s thesis at the start of the ribbon.",
    "images": [
-    "IMG_9298.jpg",
-    "IMG_9299.jpg"
+    "IMG_9295.jpg"
    ],
    "image_match": "visual"
   },
@@ -256,9 +254,9 @@
    "wall": "East",
    "section": "Early Mechanical Age",
    "category": "Apparatus",
-   "title": "Windmill & Sailboat",
+   "title": "Windmill",
    "formula_or_text": "",
-   "description": "The transition from muscle to wind power via the windmill and the sailboat.",
+   "description": "A windmill near the top of the corner, with men straining at a beam below: the transition from muscle to wind power. (No sailboat can be seen in the photographs.)",
    "significance": "The first harnessing of a natural force, in the words of the inscription, beyond human and animal strength.",
    "images": [
     "IMG_9299.jpg",
@@ -919,8 +917,8 @@
    "category": "Figure",
    "title": "Pasteur, Edison, Bell, Marconi & Marie Curie",
    "formula_or_text": "",
-   "description": "Portraits of Pasteur, Edison, Bell (with a plaque “BELL TELEPHONE”), Marconi and Marie Curie.",
-   "significance": "Inventors and scientists whose work reached everyday life: germ theory, electric light, the telephone, radio and radioactivity. Marie Curie is one of the mural’s three women.",
+   "description": "Cards labeled “BELL TELEPHONE”, “MARCONI WIRELESS TELE[GRAPH]”, “EDISON EFFECT” and one ending “…STEUR” (presumably Pasteur) near a card reading “Hydrophobia · Anthrax”. A woman holding a flask has no painted name; she may be meant for Marie Curie, but that rests only on her appearance.",
+   "significance": "Inventors and scientists whose work reached everyday life: germ theory, the electric bulb, the telephone, radio and radioactivity.",
    "images": [
     "IMG_9331.jpg",
     "IMG_9328.jpg"
@@ -929,8 +927,8 @@
   },
   {
    "id": "cave-paintings-scripts",
-   "wall": "West",
-   "section": "Ancient Roots (NW Corner)",
+   "wall": "North",
+   "section": "West End: Ancient Roots",
    "category": "Inscription",
    "title": "Cave Paintings, Fire, Glass, Phoenician & Egyptian Scripts",
    "formula_or_text": "",
@@ -944,8 +942,8 @@
   },
   {
    "id": "panta-rhei",
-   "wall": "West",
-   "section": "Ancient Roots (NW Corner)",
+   "wall": "North",
+   "section": "West End: Ancient Roots",
    "category": "Inscription",
    "title": "Greek Inscription “παντα ρει”",
    "formula_or_text": "παντα ρει — “everything flows” (Heraclitus)",
@@ -958,8 +956,8 @@
   },
   {
    "id": "pythagoras",
-   "wall": "West",
-   "section": "Ancient Roots (NW Corner)",
+   "wall": "North",
+   "section": "West End: Ancient Roots",
    "category": "Equation & Law",
    "title": "Pythagoras",
    "formula_or_text": "c² = a² + b²;  πc² = πa² + πb²",
@@ -972,8 +970,8 @@
   },
   {
    "id": "archimedes",
-   "wall": "West",
-   "section": "Ancient Roots (NW Corner)",
+   "wall": "North",
+   "section": "West End: Ancient Roots",
    "category": "Equation & Law",
    "title": "Archimedes",
    "formula_or_text": "F = dgV",
@@ -988,8 +986,8 @@
   },
   {
    "id": "euclid",
-   "wall": "West",
-   "section": "Ancient Roots (NW Corner)",
+   "wall": "North",
+   "section": "West End: Ancient Roots",
    "category": "Equation & Law",
    "title": "Euclid",
    "formula_or_text": "AB/AK = AK/KB",
@@ -1002,8 +1000,8 @@
   },
   {
    "id": "heron-formula",
-   "wall": "West",
-   "section": "Ancient Roots (NW Corner)",
+   "wall": "North",
+   "section": "West End: Ancient Roots",
    "category": "Equation & Law",
    "title": "Heron’s Formula",
    "formula_or_text": "S = √[s(s−a)(s−b)(s−c)]",

@@ -1,14 +1,14 @@
 /* Brooklyn Tech lobby mural — archive behaviour. Data: data/catalog.json */
 {
   const WALLS = [
-    { name: "North", id: "north-wall", title: "North wall — The Origin", sub: "“The Thinker” above the fireplace, and the split into mental and physical labor." },
+    { name: "North", id: "north-wall", title: "North wall — The Origin", sub: "“The Thinker” above the fireplace, the start and end of the inscription, and the Greek and Egyptian roots on either side." },
     { name: "East", id: "east-wall", title: "East wall — Physical Labor & Mechanical Power", sub: "From pulley and windmill to steam, dams and power plants." },
-    { name: "West", id: "west-wall", title: "West wall — Mental Labor & the Hero’s Gallery", sub: "From Greek geometry through Galileo and Newton to the 19th-century pioneers." },
+    { name: "West", id: "west-wall", title: "West wall — Mental Labor & the Hero’s Gallery", sub: "From the medieval scholars through Galileo and Newton to the 19th-century pioneers." },
     { name: "South", id: "south-wall", title: "South wall — Modern Science, Self-Portrait & Quantum Apex", sub: "Clasped hands above the doors, where mind and matter meet." },
   ];
   const CATS = ["Figure", "Equation & Law", "Apparatus", "Inscription", "Hidden Detail", "Philosophy & Text", "Music & Literature"];
   let PHOTOS = [];
-  const RIBBON = [["IMG_9299.jpg", "“…by the union of…” (north wall, east side)"], ["IMG_9323.jpg", "“…ress of man’s c…”"], ["IMG_9327.jpg", "“…cord of evolu…”"], ["IMG_9387.jpg", "“…hands power o…”"], ["IMG_9391.jpg", "“…within his…”"], ["IMG_9380.jpg", "“towards a m…”"], ["IMG_9381.jpg", "“…ened civ…”"], ["IMG_9290.jpg", "“…superstition” (north wall, west side)"]];
+  const RIBBON = [["IMG_9295.jpg", "“Thus by the union of mind…” (right of the Thinker)"], ["IMG_9323.jpg", "“…ress of man’s c…”"], ["IMG_9327.jpg", "“…cord of evolu…”"], ["IMG_9387.jpg", "“…hands power o…”"], ["IMG_9391.jpg", "“…within his…”"], ["IMG_9380.jpg", "“towards a m…”"], ["IMG_9381.jpg", "“…ened civ…”"], ["IMG_9293.jpg", "“…ignorance & superstition” (left of the Thinker)"]];
   const FULL = "flattened/", THUMB = "thumbs/";
 
   const $ = (s) => document.querySelector(s);
