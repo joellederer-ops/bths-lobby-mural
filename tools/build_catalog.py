@@ -133,12 +133,12 @@ E("laws-of-motion-south", S, sec, EQ, "Laws of Motion (1, 2, 3)", "",
   "Shown on the open books at the apex.",
   "Newton’s three laws, repeated here among modern physics; they also appear with Newton on the west wall.",
   [9318, 9321])
-E("organic-growth", S, sec, EQ, "Law of Organic Growth & Decadence", "A = Pe^(rt)",
-  "Shown on the open books at the apex.",
+E("organic-growth", S, sec, EQ, "Law of Organic Growth & Decadence", "A = Pe^(nr)  •  A = Pe^(−nr)",
+  "Shown on a red book at the apex, as two formulas: growth and decay (“decadence”).",
   "Exponential growth and decay, the law behind compound interest, population growth and radioactive decay.",
   [9319, 9320])
 E("law-of-probability", S, sec, EQ, "Law of Probability", "",
-  "Shown on the open books at the apex.",
+  "Shown on a red book at the apex as a bell-shaped curve, with no formula.",
   "The mathematics of chance, which underlies quantum theory and statistics.",
   [9319, 9320])
 sec = "Open Books"
@@ -154,12 +154,12 @@ E("political-economy", S, sec, PHI, "Political Economy", "M−C−M+m and C−M�
   "Formulas of exchange on the open reference pages.",
   "Two formulas of exchange: money buying goods to be sold for more money, and goods sold for money to buy other goods.",
   [9318, 9319])
-E("unity-of-opposites", S, sec, PHI, "Unity of Opposites", "F = mm′/ur²",
-  "An inverse-square force law labeled with a philosophical principle on the open reference pages.",
-  "Pairs a dialectical idea with the physics of attraction between opposite charges or poles.",
+E("unity-of-opposites", S, sec, PHI, "Unity of Opposites", "F = mm′/μr²",
+  "On a red book beside a horseshoe magnet and its field lines: the force between two magnetic poles m and m′, a distance r apart, in a medium of permeability μ.",
+  "Pairs a dialectical idea with the attraction between a magnet’s opposite poles.",
   [9319, 9320])
-E("physical-constants", S, sec, PHI, "Physical Constants", "Electron • Avogadro Constant • Boltzmann Constant • Planck’s Element • Wien Constant • Stefan’s Constant",
-  "A table of physical constants on the open reference pages.",
+E("physical-constants", S, sec, PHI, "Physical Constants", "Electron e = 4.770 × 10⁻¹⁰ • Avogadro Constant N = 6.064 × 10²³ • No. of Gas Molecules per c.c. • Boltzmann Constant • Mass of Atom of Unit • Mass of an Atom of … • Planck’s Element • Wien Constant • “Stephen” B[oltzmann] • Grating …",
+  "A table of physical constants on the open reference pages; some values are hidden by the angle. “Planck’s element” is the period name for Planck’s constant h; “Stephen” is Starr’s spelling of Stefan. The numbers are the accepted values of the early 1930s.",
   "The measured numbers on which modern physics and chemistry rest.",
   [9318, 9321])
 sec = "Right of Center (Atomic & Quantum)"
@@ -204,13 +204,13 @@ E("millikan", S, sec, APP, "Millikan Oil-Drop Experiment", "",
   "Measured the charge of a single electron.",
   [9325, 9324])
 sec = "Right of Center (Optics & Space)"
-E("michelson-morley", S, sec, APP, "Michelson–Morley Interferometer", "",
-  "A scientist sights through an instrument beside plaques labeled “MICHELSON–MORLEY” and “INTERFEROMETER”.",
-  "Measured the velocity of light; the experiment’s result paved the way for relativity.",
+E("michelson-morley", S, sec, APP, "Michelson & the Michelson–Morley Interferometer", "",
+  "A scientist sights through an instrument beside cards labeled “MICHELSON — Experiment on Velocity of Light”, “MICHELSON–MORLEY EXPERIMENT” and “INTERFEROMETER”.",
+  "Two different experiments: Michelson’s measurements of the speed of light, and the 1887 Michelson–Morley experiment, which found no sign of the Earth moving through an “ether” and paved the way for relativity.",
   [9322, 9324])
 E("telescope-100in", S, sec, APP, "100-Inch Telescope", "",
-  "The 100-inch telescope, shown in the optics and space group.",
-  "The 100-inch Hooker telescope at Mount Wilson was the largest in the world when the mural was painted.",
+  "A large riveted telescope tube across the top of the optics and space group. No label is visible; the reference identifies it as the 100-inch telescope, which is unconfirmed.",
+  "If it is the 100-inch Hooker telescope at Mount Wilson, it was the largest in the world when the mural was painted.",
   [9322])
 E("arctic-exploration", S, sec, APP, "Arctic Exploration Motifs", "",
   "Arctic exploration motifs in the optics and space group.",
@@ -241,13 +241,13 @@ E("hertz", S, sec, EQ, "Hertz — Electromagnetic Wave Theory", "",
   "A plaque labeled for Hertz in the electronics group.",
   "Hertz produced and detected radio waves, confirming Maxwell’s theory.",
   [9330, 9331])
-E("maxwell", S, sec, EQ, "Maxwell’s Electromagnetic Theory", "F = 4πQ/A",
-  "James Clerk Maxwell, bearded, reads from a sheet headed “MAXWELL’S ELECTROMAGNETIC THEORY”.",
+E("maxwell", S, sec, EQ, "Maxwell’s Electromagnetic Theory", "∂²X/∂x² + ∂²X/∂y² + ∂²X/∂z² … (and for Y, Z)  •  F = 4πQ/A",
+  "James Clerk Maxwell, bearded, reads from a sheet headed “MAXWELL’S ELECTROMAGNETIC THEORY” carrying the wave equations for the field components X, Y, Z; beside it a separate card, “MAXWELL’S EQUATION”, reads F = 4πQ/A (the force on a unit charge beside a charged plate, in 1930s units).",
   "Unified electricity, magnetism and light into a single theory.",
   [9338, 9339, 9340])
 E("rayleigh-ramsay", S, sec, EQ, "Rayleigh & Ramsay — Periodic Table", "1869 PERIODIC TABLE 1938 (He, Ne)",
-  "A periodic table headed “1869 PERIODIC TABLE 1938”, with the noble gases helium and neon, and plaques for Rayleigh and Ramsay.",
-  "Rayleigh and Ramsay discovered the noble gases, adding a new column to Mendeleev’s 1869 table.",
+  "A periodic table headed “1869 PERIODIC TABLE” with a second year partly hidden by a hand (it ends “…38”), with the noble gases helium and neon, and plaques for Rayleigh and Ramsay.",
+  "Rayleigh and Ramsay discovered argon together (1894); Ramsay then found helium on Earth and, with Travers, neon — a new column in Mendeleev’s 1869 table.",
   [9336, 9337])
 E("gibbs-phase-rule", S, sec, EQ, "Gibbs’ Phase Rule", "F = C + 2 − P",
   "A plaque labeled “GIBBS’ PHASE RULE”.",
@@ -285,18 +285,18 @@ E("archimedes", W, sec, EQ, "Archimedes", "F = dgV",
   "Archimedes’ principle: the buoyant force equals the weight of the fluid displaced.",
   [9374, 9382, 9378])
 E("euclid", W, sec, EQ, "Euclid", "AB/AK = AK/KB",
-  "A geometric proportion on the sheets of the Greek group.",
-  "The “golden section” proportion from Euclid’s Elements.",
-  [9379, 9381])
+  "A geometric proportion with its circle-and-triangle construction, on the same sheet as Heron’s formula in the Greek group.",
+  "Euclid’s “extreme and mean ratio”, later called the golden section.",
+  [9378, 9379])
 E("heron-formula", W, sec, EQ, "Heron’s Formula", "S = √[s(s−a)(s−b)(s−c)]",
   "Heron’s formula among the Greek diagrams.",
   "Finds the area of a triangle from the lengths of its three sides.",
   [9378, 9379])
 sec = "Medieval & Renaissance"
 E("giordano-bruno", W, sec, FIG, "Giordano Bruno & Mythic Monsters", "",
-  "Giordano Bruno burning at the stake, with mythic monsters.",
+  "A figure tied to a stake in billowing smoke, beside a horned devil and bats, at the top of the west wall above the Ptolemy and Leonardo group. No name is painted; the reference identifies him as Giordano Bruno.",
   "Symbolizes ignorance and persecution, the forces the inscription says progress triumphs over.",
-  [9370, 9371])
+  [9288])
 E("ptolemy", W, sec, FIG, "Ptolemy", "",
   "A figure labeled “PTOLEMY”.",
   "His earth-centered astronomy ruled for fourteen centuries before Copernicus and Galileo.",
@@ -396,8 +396,8 @@ E("euler-lagrange-leibniz", W, sec, FIG, "Euler, Lagrange & Leibniz", "",
   "Plaques labeled “EULER” and “LAGRANGE”, with Leibniz.",
   "Mathematicians who built calculus and analytical mechanics.",
   [9348, 9353])
-E("coulomb", W, sec, EQ, "Coulomb’s Law", "F = Q1×Q2/r²",
-  "A plaque labeled “COULOMB’S LAWS”.",
+E("coulomb", W, sec, EQ, "Coulomb’s Laws", "f = Q × Q₁ / r²",
+  "A plaque labeled “COULOMB’S LAWS — 1 Magnetism, 2 Electricity”.",
   "The force between two electric charges, an inverse-square law like gravity.",
   [9349])
 E("electricity-pioneers", W, sec, FIG, "Volta, Ohm, Galvani, Ampère, Kirchhoff, Fresnel & Faraday", "Ohm: I = E/R",
@@ -405,9 +405,9 @@ E("electricity-pioneers", W, sec, FIG, "Volta, Ohm, Galvani, Ampère, Kirchhoff,
   "The battery, Ohm’s law, electric currents and circuits, light waves and electromagnetic induction.",
   [9348, 9349])
 sec = "Curved Spandrel"
-E("musical-excerpt", W, sec, MUS, "Unidentified Musical Excerpt", "Treble clef • 3/4 time • two flats (B♭ major / G minor)",
-  "A short musical phrase flanked by sound / sine wave diagrams.",
-  "Places music alongside physics as a product of the human mind; the source of the excerpt has not been identified.",
+E("musical-excerpt", W, sec, MUS, "Musical Excerpt: “The Star-Spangled Banner”", "Treble clef • B♭ major • 3/4 • F–D | B♭–D–F | B♭",
+  "The opening of “The Star-Spangled Banner” (“O say can you see”), note for note as printed in 1917, flanked by sound / sine wave diagrams, with an American flag at the upper right.",
+  "The national anthem, adopted by Congress in 1931, placed alongside physics as a product of the human mind.",
   [9343, 9344])
 E("banners", W, sec, MUS, "Banners of the Arts", "SHAKESPEARE • VOLTAIRE • BEETHOVEN • MOZART • BACH",
   "Banners naming writers and composers along the curved spandrel.",

@@ -471,8 +471,8 @@
    "section": "Central Apex (Equations)",
    "category": "Equation & Law",
    "title": "Law of Organic Growth & Decadence",
-   "formula_or_text": "A = Pe^(rt)",
-   "description": "Shown on the open books at the apex.",
+   "formula_or_text": "A = Pe^(nr)  •  A = Pe^(−nr)",
+   "description": "Shown on a red book at the apex, as two formulas: growth and decay (“decadence”).",
    "significance": "Exponential growth and decay, the law behind compound interest, population growth and radioactive decay.",
    "images": [
     "IMG_9320.jpg"
@@ -486,7 +486,7 @@
    "category": "Equation & Law",
    "title": "Law of Probability",
    "formula_or_text": "",
-   "description": "Shown on the open books at the apex.",
+   "description": "Shown on a red book at the apex as a bell-shaped curve, with no formula.",
    "significance": "The mathematics of chance, which underlies quantum theory and statistics.",
    "images": [
     "IMG_9320.jpg"
@@ -544,9 +544,9 @@
    "section": "Open Books",
    "category": "Philosophy & Text",
    "title": "Unity of Opposites",
-   "formula_or_text": "F = mm′/ur²",
-   "description": "An inverse-square force law labeled with a philosophical principle on the open reference pages.",
-   "significance": "Pairs a dialectical idea with the physics of attraction between opposite charges or poles.",
+   "formula_or_text": "F = mm′/μr²",
+   "description": "On a red book beside a horseshoe magnet and its field lines: the force between two magnetic poles m and m′, a distance r apart, in a medium of permeability μ.",
+   "significance": "Pairs a dialectical idea with the attraction between a magnet’s opposite poles.",
    "images": [
     "IMG_9320.jpg"
    ],
@@ -558,8 +558,8 @@
    "section": "Open Books",
    "category": "Philosophy & Text",
    "title": "Physical Constants",
-   "formula_or_text": "Electron • Avogadro Constant • Boltzmann Constant • Planck’s Element • Wien Constant • Stefan’s Constant",
-   "description": "A table of physical constants on the open reference pages.",
+   "formula_or_text": "Electron e = 4.770 × 10⁻¹⁰ • Avogadro Constant N = 6.064 × 10²³ • No. of Gas Molecules per c.c. • Boltzmann Constant • Mass of Atom of Unit • Mass of an Atom of … • Planck’s Element • Wien Constant • “Stephen” B[oltzmann] • Grating …",
+   "description": "A table of physical constants on the open reference pages; some values are hidden by the angle. “Planck’s element” is the period name for Planck’s constant h; “Stephen” is Starr’s spelling of Stefan. The numbers are the accepted values of the early 1930s.",
    "significance": "The measured numbers on which modern physics and chemistry rest.",
    "images": [
     "IMG_9318.jpg",
@@ -714,10 +714,10 @@
    "wall": "South",
    "section": "Right of Center (Optics & Space)",
    "category": "Apparatus",
-   "title": "Michelson–Morley Interferometer",
+   "title": "Michelson & the Michelson–Morley Interferometer",
    "formula_or_text": "",
-   "description": "A scientist sights through an instrument beside plaques labeled “MICHELSON–MORLEY” and “INTERFEROMETER”.",
-   "significance": "Measured the velocity of light; the experiment’s result paved the way for relativity.",
+   "description": "A scientist sights through an instrument beside cards labeled “MICHELSON — Experiment on Velocity of Light”, “MICHELSON–MORLEY EXPERIMENT” and “INTERFEROMETER”.",
+   "significance": "Two different experiments: Michelson’s measurements of the speed of light, and the 1887 Michelson–Morley experiment, which found no sign of the Earth moving through an “ether” and paved the way for relativity.",
    "images": [
     "IMG_9322.jpg"
    ],
@@ -730,8 +730,8 @@
    "category": "Apparatus",
    "title": "100-Inch Telescope",
    "formula_or_text": "",
-   "description": "The 100-inch telescope, shown in the optics and space group.",
-   "significance": "The 100-inch Hooker telescope at Mount Wilson was the largest in the world when the mural was painted.",
+   "description": "A large riveted telescope tube across the top of the optics and space group. No label is visible; the reference identifies it as the 100-inch telescope, which is unconfirmed.",
+   "significance": "If it is the 100-inch Hooker telescope at Mount Wilson, it was the largest in the world when the mural was painted.",
    "images": [
     "IMG_9322.jpg"
    ],
@@ -845,8 +845,8 @@
    "section": "Right of Center (Electronics & Chem)",
    "category": "Equation & Law",
    "title": "Maxwell’s Electromagnetic Theory",
-   "formula_or_text": "F = 4πQ/A",
-   "description": "James Clerk Maxwell, bearded, reads from a sheet headed “MAXWELL’S ELECTROMAGNETIC THEORY”.",
+   "formula_or_text": "∂²X/∂x² + ∂²X/∂y² + ∂²X/∂z² … (and for Y, Z)  •  F = 4πQ/A",
+   "description": "James Clerk Maxwell, bearded, reads from a sheet headed “MAXWELL’S ELECTROMAGNETIC THEORY” carrying the wave equations for the field components X, Y, Z; beside it a separate card, “MAXWELL’S EQUATION”, reads F = 4πQ/A (the force on a unit charge beside a charged plate, in 1930s units).",
    "significance": "Unified electricity, magnetism and light into a single theory.",
    "images": [
     "IMG_9338.jpg",
@@ -861,8 +861,8 @@
    "category": "Equation & Law",
    "title": "Rayleigh & Ramsay — Periodic Table",
    "formula_or_text": "1869 PERIODIC TABLE 1938 (He, Ne)",
-   "description": "A periodic table headed “1869 PERIODIC TABLE 1938”, with the noble gases helium and neon, and plaques for Rayleigh and Ramsay.",
-   "significance": "Rayleigh and Ramsay discovered the noble gases, adding a new column to Mendeleev’s 1869 table.",
+   "description": "A periodic table headed “1869 PERIODIC TABLE” with a second year partly hidden by a hand (it ends “…38”), with the noble gases helium and neon, and plaques for Rayleigh and Ramsay.",
+   "significance": "Rayleigh and Ramsay discovered argon together (1894); Ramsay then found helium on Earth and, with Travers, neon — a new column in Mendeleev’s 1869 table.",
    "images": [
     "IMG_9336.jpg",
     "IMG_9337.jpg"
@@ -993,10 +993,10 @@
    "category": "Equation & Law",
    "title": "Euclid",
    "formula_or_text": "AB/AK = AK/KB",
-   "description": "A geometric proportion on the sheets of the Greek group.",
-   "significance": "The “golden section” proportion from Euclid’s Elements.",
+   "description": "A geometric proportion with its circle-and-triangle construction, on the same sheet as Heron’s formula in the Greek group.",
+   "significance": "Euclid’s “extreme and mean ratio”, later called the golden section.",
    "images": [
-    "IMG_9381.jpg"
+    "IMG_9378.jpg"
    ],
    "image_match": "visual"
   },
@@ -1021,10 +1021,10 @@
    "category": "Figure",
    "title": "Giordano Bruno & Mythic Monsters",
    "formula_or_text": "",
-   "description": "Giordano Bruno burning at the stake, with mythic monsters.",
+   "description": "A figure tied to a stake in billowing smoke, beside a horned devil and bats, at the top of the west wall above the Ptolemy and Leonardo group. No name is painted; the reference identifies him as Giordano Bruno.",
    "significance": "Symbolizes ignorance and persecution, the forces the inscription says progress triumphs over.",
    "images": [
-    "IMG_9371.jpg"
+    "IMG_9288.jpg"
    ],
    "image_match": "visual"
   },
@@ -1388,9 +1388,9 @@
    "wall": "West",
    "section": "18th–19th C. Pioneers",
    "category": "Equation & Law",
-   "title": "Coulomb’s Law",
-   "formula_or_text": "F = Q1×Q2/r²",
-   "description": "A plaque labeled “COULOMB’S LAWS”.",
+   "title": "Coulomb’s Laws",
+   "formula_or_text": "f = Q × Q₁ / r²",
+   "description": "A plaque labeled “COULOMB’S LAWS — 1 Magnetism, 2 Electricity”.",
    "significance": "The force between two electric charges, an inverse-square law like gravity.",
    "images": [
     "IMG_9349.jpg"
@@ -1417,10 +1417,10 @@
    "wall": "West",
    "section": "Curved Spandrel",
    "category": "Music & Literature",
-   "title": "Unidentified Musical Excerpt",
-   "formula_or_text": "Treble clef • 3/4 time • two flats (B♭ major / G minor)",
-   "description": "A short musical phrase flanked by sound / sine wave diagrams.",
-   "significance": "Places music alongside physics as a product of the human mind; the source of the excerpt has not been identified.",
+   "title": "Musical Excerpt: “The Star-Spangled Banner”",
+   "formula_or_text": "Treble clef • B♭ major • 3/4 • F–D | B♭–D–F | B♭",
+   "description": "The opening of “The Star-Spangled Banner” (“O say can you see”), note for note as printed in 1917, flanked by sound / sine wave diagrams, with an American flag at the upper right.",
+   "significance": "The national anthem, adopted by Congress in 1931, placed alongside physics as a product of the human mind.",
    "images": [
     "IMG_9343.jpg"
    ],
