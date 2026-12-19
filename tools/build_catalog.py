@@ -24,7 +24,7 @@ FIG, EQ, APP, INS, HID, PHI, MUS = ("Figure", "Equation & Law", "Apparatus", "In
 sec = "Center (Above Fireplace)"
 E("the-thinker", N, sec, FIG, "“The Thinker” (Archetypal Engineer-Creator)", "",
   "Furrowed-brow figure holding an oversized drafting triangle and compass over an open book and inkwell, framed by scrolls of blueprints.",
-  "The mural’s point of origin, from which the story splits into physical labor (east) and mental labor (west). 1930s newspapers frequently compared the face to Franklin D. Roosevelt.",
+  "The mural’s point of origin, from which the story splits into physical labor (east) and mental labor (west). In September 1934 Starr told the Brooklyn Daily Eagle that he was using President Roosevelt’s face for this figure, as a symbol of creative power rather than a political statement.",
   [9294, 9386, 9293])
 sec = "Fireplace Mantel"
 E("mantel-inscription", N, sec, INS, "Carved Stone Mantel Text", "MATHEMATICS • SCIENCE • TECHNOLOGY",
@@ -94,8 +94,8 @@ E("bridge-surveyor", S, sec, APP, "Suspension Bridge, Surveyor, Turbines & Locom
   "Modern engineering at full scale: the infrastructure that 1930s engineers and Brooklyn Tech graduates were building.",
   [9311, 9312, 9313, 9314])
 sec = "Left of Center (Drafting Table)"
-E("starr-self-portrait", S, sec, HID, "Maxwell W. Starr Self-Portrait", "",
-  "Three contemporary engineers/students work over open books. The mustachioed man in the white shirt pointing at the drafting board is Maxwell W. Starr, flanked by a female drafter (left) and a Black colleague (right).",
+E("starr-self-portrait", S, sec, HID, "Maxwell Starr Self-Portrait", "",
+  "Three contemporary engineers/students work over open books. The mustachioed man in the white shirt pointing at the drafting board is, according to the 1997 booklet, Maxwell Starr himself, flanked by a female drafter (left) and a Black colleague (right).",
   "The artist placed himself among modern engineers. The group includes a woman and a Black colleague, progressive for a 1934 public commission.",
   [9388, 9389, 9390])
 sec = "Lower Scrap Pile"
@@ -440,7 +440,7 @@ for e in entries:
 
 meta = {
   "title": "The History of Mankind in Terms of Mental and Physical Labor",
-  "artist": "Maxwell W. Starr",
+  "artist": "Maxwell Starr",
   "source": "Brooklyn Tech Lobby Mural: Exhaustive Master Reference & Archive (Tier 3)",
   "image_count": len(list(FLAT.glob("IMG_*.jpg"))),
   "gallery": [f.name for f in sorted(FLAT.glob("IMG_*.jpg")) if int(f.stem[4:]) not in DUPES],
